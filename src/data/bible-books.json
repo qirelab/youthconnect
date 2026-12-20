@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "bb001",
+    "file": "bb001.webp",
+    "bookKey": "genesis",
+    "bookNumber": 1,
+    "testament": "old",
+    "en": "Genesis",
+    "ru": "Бытие",
+    "clue": "A lush garden with a single glowing tree bearing golden fruit and a coiled emerald serpent at its roots"
+  },
+  {
+    "id": "bb002",
+    "file": "bb002.webp",
+    "bookKey": "genesis",
+    "bookNumber": 1,
+    "testament": "old",
+    "en": "Genesis",
+    "ru": "Бытие",
+    "clue": "A wooden ark resting on a misty mountain peak as a white dove flies back carrying an olive twig under a vivid rainbow"
+  },
+  {
+    "id": "bb003",
+    "file": "bb003.webp",
+    "bookKey": "exodus",
+    "bookNumber": 2,
+    "testament": "old",
+    "en": "Exodus",
+    "ru": "Исход",
+    "clue": "A desert thornbush ablaze with bright flames whose green leaves remain completely unburned, with a pair of dusty leather sandals left on the sand beside it"
+  },
+  {
+    "id": "bb004",
+    "file": "bb004.webp",
+    "bookKey": "exodus",
+    "bookNumber": 2,
+    "testament": "old",
+    "en": "Exodus",
+    "ru": "Исход",
+    "clue": "Two towering translucent walls of turquoise ocean water standing apart to reveal a dry sandy seabed path between them"
+  },
+  {
+    "id": "bb005",
+    "file": "bb005.webp",
+    "bookKey": "leviticus",
+    "bookNumber": 3,
+    "testament": "old",
+    "en": "Leviticus",
+    "ru": "Левит",
+    "clue": "A golden ornate priestly breastplate inlaid with twelve glowing gemstones beside a smoking bronze incense censer"
+  },
+  {
+    "id": "bb006",
+    "file": "bb006.webp",
+    "bookKey": "numbers",
+    "bookNumber": 4,
+    "testament": "old",
+    "en": "Numbers",
+    "ru": "Числа",
+    "clue": "A weathered scroll displaying the universal numerals 1 through 12 arranged beside an ancient brass tally abacus"
+  },
+  {
+    "id": "bb007",
+    "file": "bb007.webp",
+    "bookKey": "numbers",
+    "bookNumber": 4,
+    "testament": "old",
+    "en": "Numbers",
+    "ru": "Числа",
+    "clue": "A gleaming bronze serpent coiled around the top of a tall wooden pole rising above a sunlit desert camp of tents"
+  },
+  {
+    "id": "bb008",
+    "file": "bb008.webp",
+    "bookKey": "deuteronomy",
+    "bookNumber": 5,
+    "testament": "old",
+    "en": "Deuteronomy",
+    "ru": "Второзаконие",
+    "clue": "Two smooth blank stone tablets resting on a rocky mountaintop overlooking a green fertile river valley in the distance"
+  },
+  {
+    "id": "bb009",
+    "file": "bb009.webp",
+    "bookKey": "joshua",
+    "bookNumber": 6,
+    "testament": "old",
+    "en": "Joshua",
+    "ru": "Иисус Навин",
+    "clue": "Crumbling ancient stone city walls collapsing inward as seven curved ram's horn trumpets gleam in the foreground"
+  },
+  {
+    "id": "bb010",
+    "file": "bb010.webp",
+    "bookKey": "joshua",
+    "bookNumber": 6,
+    "testament": "old",
+    "en": "Joshua",
+    "ru": "Иисус Навин",
+    "clue": "A vivid scarlet braided cord hanging down from a lone window in a tall ancient mudbrick wall at dusk"
+  },
+  {
+    "id": "bb011",
+    "file": "bb011.webp",
+    "bookKey": "judges",
+    "bookNumber": 7,
+    "testament": "old",
+    "en": "Judges",
+    "ru": "Книга Судей",
+    "clue": "A polished dark wooden judge's gavel resting on a sound block on an aged parchment surface"
+  },
+  {
+    "id": "bb012",
+    "file": "bb012.webp",
+    "bookKey": "judges",
+    "bookNumber": 7,
+    "testament": "old",
+    "en": "Judges",
+    "ru": "Книга Судей",
+    "clue": "Two colossal cracked stone temple pillars leaning apart with a shattered bronze chain and a lock of long dark hair on the floor"
+  },
+  {
+    "id": "bb013",
+    "file": "bb013.webp",
+    "bookKey": "ruth",
+    "bookNumber": 8,
+    "testament": "old",
+    "en": "Ruth",
+    "ru": "Руфь",
+    "clue": "A woven wicker basket overflowing with freshly gleaned golden barley stalks resting in a sunlit harvest field"
+  },
+  {
+    "id": "bb014",
+    "file": "bb014.webp",
+    "bookKey": "ruth",
+    "bookNumber": 8,
+    "testament": "old",
+    "en": "Ruth",
+    "ru": "Руфь",
+    "clue": "A single worn leather sandal placed on a stone bench at an ancient arched city gate beside a bundle of grain"
+  },
+  {
+    "id": "bb015",
+    "file": "bb015.webp",
+    "bookKey": "1_samuel",
+    "bookNumber": 9,
+    "testament": "old",
+    "en": "1 Samuel",
+    "ru": "1 Царств",
+    "clue": "A woven leather shepherd's sling and five smooth grey river stones arranged beside a massive dented bronze helmet"
+  },
+  {
+    "id": "bb016",
+    "file": "bb016.webp",
+    "bookKey": "1_samuel",
+    "bookNumber": 9,
+    "testament": "old",
+    "en": "1 Samuel",
+    "ru": "1 Царств",
+    "clue": "A carved ram's horn flask pouring shimmering golden olive oil beside a small wooden shepherd's harp"
+  },
+  {
+    "id": "bb017",
+    "file": "bb017.webp",
+    "bookKey": "2_samuel",
+    "bookNumber": 10,
+    "testament": "old",
+    "en": "2 Samuel",
+    "ru": "2 Царств",
+    "clue": "A grand golden ark carried on long wooden poles approaching a sunlit stone hilltop citadel"
+  },
+  {
+    "id": "bb018",
+    "file": "bb018.webp",
+    "bookKey": "2_samuel",
+    "bookNumber": 10,
+    "testament": "old",
+    "en": "2 Samuel",
+    "ru": "2 Царств",
+    "clue": "A single small white lamb standing alone in a courtyard opposite a lush hillside crowded with a rich flock of sheep"
+  },
+  {
+    "id": "bb019",
+    "file": "bb019.webp",
+    "bookKey": "1_kings",
+    "bookNumber": 11,
+    "testament": "old",
+    "en": "1 Kings",
+    "ru": "3 Царств",
+    "clue": "A gleaming royal gold crown resting on a velvet cushion beside a balanced brass scale and a small wooden cradle"
+  },
+  {
+    "id": "bb020",
+    "file": "bb020.webp",
+    "bookKey": "1_kings",
+    "bookNumber": 11,
+    "testament": "old",
+    "en": "1 Kings",
+    "ru": "3 Царств",
+    "clue": "A blazing pillar of fire descending from a dark sky onto a water-soaked stone altar surrounded by a trench on a mountain ridge"
+  },
+  {
+    "id": "bb021",
+    "file": "bb021.webp",
+    "bookKey": "2_kings",
+    "bookNumber": 12,
+    "testament": "old",
+    "en": "2 Kings",
+    "ru": "4 Царств",
+    "clue": "A blazing chariot pulled by horses of pure fire ascending into a swirling golden whirlwind above a river"
+  },
+  {
+    "id": "bb022",
+    "file": "bb022.webp",
+    "bookKey": "2_kings",
+    "bookNumber": 12,
+    "testament": "old",
+    "en": "2 Kings",
+    "ru": "4 Царств",
+    "clue": "A modest clay jar pouring an endless shimmering stream of olive oil into rows of dozens of empty earthen vessels"
+  },
+  {
+    "id": "bb023",
+    "file": "bb023.webp",
+    "bookKey": "1_chronicles",
+    "bookNumber": 13,
+    "testament": "old",
+    "en": "1 Chronicles",
+    "ru": "1 Паралипоменон",
+    "clue": "An intricate branching family tree carved in gold relief rising from ancient roots toward a golden temple silhouette"
+  },
+  {
+    "id": "bb024",
+    "file": "bb024.webp",
+    "bookKey": "2_chronicles",
+    "bookNumber": 14,
+    "testament": "old",
+    "en": "2 Chronicles",
+    "ru": "2 Паралипоменон",
+    "clue": "A magnificent newly built limestone and cedar temple with two tall bronze pillars and a luminous golden cloud filling its courtyard"
+  },
+  {
+    "id": "bb025",
+    "file": "bb025.webp",
+    "bookKey": "ezra",
+    "bookNumber": 15,
+    "testament": "old",
+    "en": "Ezra",
+    "ru": "Ездра",
+    "clue": "A newly laid stone temple foundation with mason's plumb line and trowels beside an unrolled blank parchment scroll"
+  },
+  {
+    "id": "bb026",
+    "file": "bb026.webp",
+    "bookKey": "nehemiah",
+    "bookNumber": 16,
+    "testament": "old",
+    "en": "Nehemiah",
+    "ru": "Неемия",
+    "clue": "A partially rebuilt stone city wall with a bricklayer's iron trowel crossed beside a gleaming bronze sword"
+  },
+  {
+    "id": "bb027",
+    "file": "bb027.webp",
+    "bookKey": "esther",
+    "bookNumber": 17,
+    "testament": "old",
+    "en": "Esther",
+    "ru": "Есфирь",
+    "clue": "A slender golden royal scepter extended forward toward a delicate jeweled queen's diadem in a Persian marble palace"
+  },
+  {
+    "id": "bb028",
+    "file": "bb028.webp",
+    "bookKey": "esther",
+    "bookNumber": 17,
+    "testament": "old",
+    "en": "Esther",
+    "ru": "Есфирь",
+    "clue": "A pair of ancient carved stone dice resting beside a sealed royal wax signet ring and a banquet goblet"
+  },
+  {
+    "id": "bb029",
+    "file": "bb029.webp",
+    "bookKey": "job",
+    "bookNumber": 18,
+    "testament": "old",
+    "en": "Job",
+    "ru": "Иов",
+    "clue": "A solitary broken clay potsherd resting on a mound of grey ashes beneath a towering swirling storm whirlwind"
+  },
+  {
+    "id": "bb030",
+    "file": "bb030.webp",
+    "bookKey": "job",
+    "bookNumber": 18,
+    "testament": "old",
+    "en": "Job",
+    "ru": "Иов",
+    "clue": "Three empty weathered wooden stools arranged in a quiet semicircle facing a lone heap of ashes under a vast starry sky"
+  },
+  {
+    "id": "bb031",
+    "file": "bb031.webp",
+    "bookKey": "psalms",
+    "bookNumber": 19,
+    "testament": "old",
+    "en": "Psalms",
+    "ru": "Псалтирь",
+    "clue": "An ornate golden ten-stringed ancient harp glowing softly beside a still stream in a green pasture"
+  },
+  {
+    "id": "bb032",
+    "file": "bb032.webp",
+    "bookKey": "psalms",
+    "bookNumber": 19,
+    "testament": "old",
+    "en": "Psalms",
+    "ru": "Псалтирь",
+    "clue": "A wooden shepherd's crook and a small glowing oil lamp resting on a mossy path beside a dark shadowy valley"
+  },
+  {
+    "id": "bb033",
+    "file": "bb033.webp",
+    "bookKey": "proverbs",
+    "bookNumber": 20,
+    "testament": "old",
+    "en": "Proverbs",
+    "ru": "Притчи",
+    "clue": "A wise barn owl perched quietly beside a golden antique key and an open leather-bound blank notebook"
+  },
+  {
+    "id": "bb034",
+    "file": "bb034.webp",
+    "bookKey": "proverbs",
+    "bookNumber": 20,
+    "testament": "old",
+    "en": "Proverbs",
+    "ru": "Притчи",
+    "clue": "A tiny diligent ant carrying a golden grain of wheat along a sunlit stone beside a shimmering honeycomb"
+  },
+  {
+    "id": "bb035",
+    "file": "bb035.webp",
+    "bookKey": "ecclesiastes",
+    "bookNumber": 21,
+    "testament": "old",
+    "en": "Ecclesiastes",
+    "ru": "Екклесиаст",
+    "clue": "An antique glass hourglass with falling golden sand beside a delicate wisp of vanishing white smoke in a sunbeam"
+  },
+  {
+    "id": "bb036",
+    "file": "bb036.webp",
+    "bookKey": "song_of_solomon",
+    "bookNumber": 22,
+    "testament": "old",
+    "en": "Song of Solomon",
+    "ru": "Песнь Песней",
+    "clue": "A blooming crimson rose and white valley lilies arranged beside split ruby pomegranates and two white doves"
+  },
+  {
+    "id": "bb037",
+    "file": "bb037.webp",
+    "bookKey": "isaiah",
+    "bookNumber": 23,
+    "testament": "old",
+    "en": "Isaiah",
+    "ru": "Исаия",
+    "clue": "A single glowing red-hot ember held delicately in antique golden tongs against a cloud of temple incense"
+  },
+  {
+    "id": "bb038",
+    "file": "bb038.webp",
+    "bookKey": "isaiah",
+    "bookNumber": 23,
+    "testament": "old",
+    "en": "Isaiah",
+    "ru": "Исаия",
+    "clue": "A gentle wolf and a small white lamb resting peacefully side by side beside a green shoot sprouting from a weathered tree stump"
+  },
+  {
+    "id": "bb039",
+    "file": "bb039.webp",
+    "bookKey": "jeremiah",
+    "bookNumber": 24,
+    "testament": "old",
+    "en": "Jeremiah",
+    "ru": "Иеремия",
+    "clue": "A potter's wooden spinning wheel shaping a wet clay vessel beside a cracked discarded clay jar"
+  },
+  {
+    "id": "bb040",
+    "file": "bb040.webp",
+    "bookKey": "jeremiah",
+    "bookNumber": 24,
+    "testament": "old",
+    "en": "Jeremiah",
+    "ru": "Иеремия",
+    "clue": "A heavy carved wooden ox yoke resting on dusty cobblestones beside a flowering almond branch"
+  },
+  {
+    "id": "bb041",
+    "file": "bb041.webp",
+    "bookKey": "lamentations",
+    "bookNumber": 25,
+    "testament": "old",
+    "en": "Lamentations",
+    "ru": "Плач Иеремии",
+    "clue": "Empty ruined stone arches of a deserted city at dawn with a single glistening teardrop falling onto a weathered stone"
+  },
+  {
+    "id": "bb042",
+    "file": "bb042.webp",
+    "bookKey": "ezekiel",
+    "bookNumber": 26,
+    "testament": "old",
+    "en": "Ezekiel",
+    "ru": "Иезекииль",
+    "clue": "A vast arid desert valley scattered with bleached dry bones as a luminous wind sweeps across them"
+  },
+  {
+    "id": "bb043",
+    "file": "bb043.webp",
+    "bookKey": "ezekiel",
+    "bookNumber": 26,
+    "testament": "old",
+    "en": "Ezekiel",
+    "ru": "Иезекииль",
+    "clue": "Two glowing concentric golden wheels intersecting at right angles, their rims studded with gleaming jewel-like eyes amid storm clouds"
+  },
+  {
+    "id": "bb044",
+    "file": "bb044.webp",
+    "bookKey": "daniel",
+    "bookNumber": 27,
+    "testament": "old",
+    "en": "Daniel",
+    "ru": "Даниил",
+    "clue": "Three majestic lions lying calmly asleep inside a deep sunlit stone pit as a shaft of light streams from an opening above"
+  },
+  {
+    "id": "bb045",
+    "file": "bb045.webp",
+    "bookKey": "daniel",
+    "bookNumber": 27,
+    "testament": "old",
+    "en": "Daniel",
+    "ru": "Даниил",
+    "clue": "A towering ancient statue made of layered gold head, silver chest, bronze waist, iron legs, and crumbling clay feet"
+  },
+  {
+    "id": "bb046",
+    "file": "bb046.webp",
+    "bookKey": "hosea",
+    "bookNumber": 28,
+    "testament": "old",
+    "en": "Hosea",
+    "ru": "Осия",
+    "clue": "A broken golden wedding ring gently mended with glowing gold beside fifteen silver coins and a sack of barley"
+  },
+  {
+    "id": "bb047",
+    "file": "bb047.webp",
+    "bookKey": "joel",
+    "bookNumber": 29,
+    "testament": "old",
+    "en": "Joel",
+    "ru": "Иоиль",
+    "clue": "A dense dark cloud of locusts sweeping across a golden wheat field under a dramatic blood-red eclipse moon"
+  },
+  {
+    "id": "bb048",
+    "file": "bb048.webp",
+    "bookKey": "amos",
+    "bookNumber": 30,
+    "testament": "old",
+    "en": "Amos",
+    "ru": "Амос",
+    "clue": "A heavy brass plumb line hanging perfectly straight beside a crooked ancient stone wall and a woven basket of ripe summer figs"
+  },
+  {
+    "id": "bb049",
+    "file": "bb049.webp",
+    "bookKey": "obadiah",
+    "bookNumber": 31,
+    "testament": "old",
+    "en": "Obadiah",
+    "ru": "Авдий",
+    "clue": "An eagle's nest perched impossibly high inside a rose-red sandstone cliff fortress carved into sheer canyon rock"
+  },
+  {
+    "id": "bb050",
+    "file": "bb050.webp",
+    "bookKey": "jonah",
+    "bookNumber": 32,
+    "testament": "old",
+    "en": "Jonah",
+    "ru": "Иона",
+    "clue": "A colossal whale breaching beneath a tiny wooden sailing ship tossed on dark stormy ocean waves"
+  },
+  {
+    "id": "bb051",
+    "file": "bb051.webp",
+    "bookKey": "jonah",
+    "bookNumber": 32,
+    "testament": "old",
+    "en": "Jonah",
+    "ru": "Иона",
+    "clue": "A broad leafy green vine canopy shading a hilltop shelter overlooking a sprawling ancient walled city, with a tiny caterpillar at the vine's stem"
+  },
+  {
+    "id": "bb052",
+    "file": "bb052.webp",
+    "bookKey": "micah",
+    "bookNumber": 33,
+    "testament": "old",
+    "en": "Micah",
+    "ru": "Михей",
+    "clue": "Glowing forged iron swords being hammered on an anvil into curved wooden-handled plowshares, with a quiet starlit village of Bethlehem on a distant hill"
+  },
+  {
+    "id": "bb053",
+    "file": "bb053.webp",
+    "bookKey": "nahum",
+    "bookNumber": 34,
+    "testament": "old",
+    "en": "Nahum",
+    "ru": "Наум",
+    "clue": "Rushing floodwaters surging through shattered winged-bull stone gates of a grand ancient Mesopotamian fortress"
+  },
+  {
+    "id": "bb054",
+    "file": "bb054.webp",
+    "bookKey": "habakkuk",
+    "bookNumber": 35,
+    "testament": "old",
+    "en": "Habakkuk",
+    "ru": "Аввакум",
+    "clue": "A solitary stone watchtower overlooking a barren fig tree and empty vineyard while a graceful deer leaps effortlessly across sunlit mountain peaks"
+  },
+  {
+    "id": "bb055",
+    "file": "bb055.webp",
+    "bookKey": "zephaniah",
+    "bookNumber": 36,
+    "testament": "old",
+    "en": "Zephaniah",
+    "ru": "Софония",
+    "clue": "An antique glowing brass oil lantern searching through dark shadowed stone alleys toward a bright celebratory sunrise"
+  },
+  {
+    "id": "bb056",
+    "file": "bb056.webp",
+    "bookKey": "haggai",
+    "bookNumber": 37,
+    "testament": "old",
+    "en": "Haggai",
+    "ru": "Аггей",
+    "clue": "Stacks of freshly cut cedar logs lying beside abandoned temple ruins while ornate paneled houses stand finished in the background"
+  },
+  {
+    "id": "bb057",
+    "file": "bb057.webp",
+    "bookKey": "zechariah",
+    "bookNumber": 38,
+    "testament": "old",
+    "en": "Zechariah",
+    "ru": "Захария",
+    "clue": "A solid gold seven-branched lampstand fed directly by two living olive trees standing on its left and right"
+  },
+  {
+    "id": "bb058",
+    "file": "bb058.webp",
+    "bookKey": "zechariah",
+    "bookNumber": 38,
+    "testament": "old",
+    "en": "Zechariah",
+    "ru": "Захария",
+    "clue": "A gentle young donkey standing peacefully on a cobblestone road strewn with palm branches beneath a royal golden crown"
+  },
+  {
+    "id": "bb059",
+    "file": "bb059.webp",
+    "bookKey": "malachi",
+    "bookNumber": 39,
+    "testament": "old",
+    "en": "Malachi",
+    "ru": "Малахия",
+    "clue": "A radiant rising golden sun with stylized feathered wings spreading warm light over a crucible of molten refining silver"
+  },
+  {
+    "id": "bb060",
+    "file": "bb060.webp",
+    "bookKey": "matthew",
+    "bookNumber": 40,
+    "testament": "new",
+    "en": "Matthew",
+    "ru": "От Матфея",
+    "clue": "A radiant giant star shining over a desert night as three ornate chests of gold, frankincense, and myrrh rest on silk"
+  },
+  {
+    "id": "bb061",
+    "file": "bb061.webp",
+    "bookKey": "matthew",
+    "bookNumber": 40,
+    "testament": "new",
+    "en": "Matthew",
+    "ru": "От Матфея",
+    "clue": "A tiny mustard seed on a stone beside a sprawling leafy mustard tree filled with nesting songbirds"
+  },
+  {
+    "id": "bb062",
+    "file": "bb062.webp",
+    "bookKey": "mark",
+    "bookNumber": 41,
+    "testament": "new",
+    "en": "Mark",
+    "ru": "От Марка",
+    "clue": "A small wooden fishing boat floating on mirror-calm glassy water surrounded by parting dark storm clouds"
+  },
+  {
+    "id": "bb063",
+    "file": "bb063.webp",
+    "bookKey": "mark",
+    "bookNumber": 41,
+    "testament": "new",
+    "en": "Mark",
+    "ru": "От Марка",
+    "clue": "A rolled-up woven straw sleeping mat being lowered by four ropes through an open hole in a flat clay roof"
+  },
+  {
+    "id": "bb064",
+    "file": "bb064.webp",
+    "bookKey": "luke",
+    "bookNumber": 42,
+    "testament": "new",
+    "en": "Luke",
+    "ru": "От Луки",
+    "clue": "A humble wooden feeding manger filled with golden straw softly illuminated inside a quiet stone stable at night"
+  },
+  {
+    "id": "bb065",
+    "file": "bb065.webp",
+    "bookKey": "luke",
+    "bookNumber": 42,
+    "testament": "new",
+    "en": "Luke",
+    "ru": "От Луки",
+    "clue": "A winding dusty country road with an open wooden gate, a fine crimson robe, a gold ring, and sandals waiting at the threshold"
+  },
+  {
+    "id": "bb066",
+    "file": "bb066.webp",
+    "bookKey": "john",
+    "bookNumber": 43,
+    "testament": "new",
+    "en": "John",
+    "ru": "От Иоанна",
+    "clue": "Six large stone water jars lined up in a sunlit courtyard with rich ruby-red wine overflowing from the rim of one jar"
+  },
+  {
+    "id": "bb067",
+    "file": "bb067.webp",
+    "bookKey": "john",
+    "bookNumber": 43,
+    "testament": "new",
+    "en": "John",
+    "ru": "От Иоанна",
+    "clue": "A rustic wooden basket holding five crusty barley loaves and two silver fish on a grassy hillside overlooking a blue lake"
+  },
+  {
+    "id": "bb068",
+    "file": "bb068.webp",
+    "bookKey": "acts",
+    "bookNumber": 44,
+    "testament": "new",
+    "en": "Acts",
+    "ru": "Деяния",
+    "clue": "Twelve delicate floating tongues of golden fire hovering in a circle inside a sunlit upper stone room with wind-blown curtains"
+  },
+  {
+    "id": "bb069",
+    "file": "bb069.webp",
+    "bookKey": "acts",
+    "bookNumber": 44,
+    "testament": "new",
+    "en": "Acts",
+    "ru": "Деяния",
+    "clue": "Heavy iron prison chains lying unlocked and open on a stone cell floor beside an unbolted heavy wooden dungeon door"
+  },
+  {
+    "id": "bb070",
+    "file": "bb070.webp",
+    "bookKey": "romans",
+    "bookNumber": 45,
+    "testament": "new",
+    "en": "Romans",
+    "ru": "К Римлянам",
+    "clue": "An iconic ancient Roman stone viaduct and Colosseum silhouette seen through a sunlit marble archway"
+  },
+  {
+    "id": "bb071",
+    "file": "bb071.webp",
+    "bookKey": "romans",
+    "bookNumber": 45,
+    "testament": "new",
+    "en": "Romans",
+    "ru": "К Римлянам",
+    "clue": "A wild green olive branch carefully grafted onto the gnarled ancient trunk of a cultivated olive tree"
+  },
+  {
+    "id": "bb072",
+    "file": "bb072.webp",
+    "bookKey": "1_corinthians",
+    "bookNumber": 46,
+    "testament": "new",
+    "en": "1 Corinthians",
+    "ru": "1 Коринфянам",
+    "clue": "A glowing red anatomical heart-shaped glass vessel resting peacefully beside an antique polished bronze hand mirror and a brass gong"
+  },
+  {
+    "id": "bb073",
+    "file": "bb073.webp",
+    "bookKey": "1_corinthians",
+    "bookNumber": 46,
+    "testament": "new",
+    "en": "1 Corinthians",
+    "ru": "1 Коринфянам",
+    "clue": "A single dry wheat seed planted in dark soil transforming upward into a radiant golden stalk of grain against a bright sky"
+  },
+  {
+    "id": "bb074",
+    "file": "bb074.webp",
+    "bookKey": "2_corinthians",
+    "bookNumber": 47,
+    "testament": "new",
+    "en": "2 Corinthians",
+    "ru": "2 Коринфянам",
+    "clue": "A humble cracked terracotta clay jar with brilliant golden treasure light shining outward through every crack"
+  },
+  {
+    "id": "bb075",
+    "file": "bb075.webp",
+    "bookKey": "galatians",
+    "bookNumber": 48,
+    "testament": "new",
+    "en": "Galatians",
+    "ru": "К Галатам",
+    "clue": "A lush cornucopia basket brimming with nine distinct colorful fruits including grapes, figs, pomegranates, olives, and peaches"
+  },
+  {
+    "id": "bb076",
+    "file": "bb076.webp",
+    "bookKey": "galatians",
+    "bookNumber": 48,
+    "testament": "new",
+    "en": "Galatians",
+    "ru": "К Галатам",
+    "clue": "A snapped heavy iron chain falling away in mid-air as a white bird soars freely out of an open wooden cage"
+  },
+  {
+    "id": "bb077",
+    "file": "bb077.webp",
+    "bookKey": "ephesians",
+    "bookNumber": 49,
+    "testament": "new",
+    "en": "Ephesians",
+    "ru": "К Ефесянам",
+    "clue": "A complete gleaming Roman soldier's armor set arranged neatly: crested helmet, breastplate, belt, shield, sandals, and short sword"
+  },
+  {
+    "id": "bb078",
+    "file": "bb078.webp",
+    "bookKey": "ephesians",
+    "bookNumber": 49,
+    "testament": "new",
+    "en": "Ephesians",
+    "ru": "К Ефесянам",
+    "clue": "A tall dividing stone wall crumbling down the middle to unite two separate courtyards over a single glowing cornerstone"
+  },
+  {
+    "id": "bb079",
+    "file": "bb079.webp",
+    "bookKey": "philippians",
+    "bookNumber": 50,
+    "testament": "new",
+    "en": "Philippians",
+    "ru": "К Филиппийцам",
+    "clue": "A sunlit Greek stadium running track leading to a gleaming golden laurel wreath waiting at the finish line"
+  },
+  {
+    "id": "bb080",
+    "file": "bb080.webp",
+    "bookKey": "philippians",
+    "bookNumber": 50,
+    "testament": "new",
+    "en": "Philippians",
+    "ru": "К Филиппийцам",
+    "clue": "A single radiant sunflower blooming brightly right beside a rusty iron prison chain inside a sunlit barred window"
+  },
+  {
+    "id": "bb081",
+    "file": "bb081.webp",
+    "bookKey": "colossians",
+    "bookNumber": 51,
+    "testament": "new",
+    "en": "Colossians",
+    "ru": "К Колоссянам",
+    "clue": "A luminous golden crown floating at the center of orbiting planets, stars, and galaxies held together in cosmic harmony"
+  },
+  {
+    "id": "bb082",
+    "file": "bb082.webp",
+    "bookKey": "1_thessalonians",
+    "bookNumber": 52,
+    "testament": "new",
+    "en": "1 Thessalonians",
+    "ru": "1 Фессалоникийцам",
+    "clue": "A gleaming golden trumpet emerging from luminous parting clouds at sunrise above a quiet sleeping hillside town"
+  },
+  {
+    "id": "bb083",
+    "file": "bb083.webp",
+    "bookKey": "2_thessalonians",
+    "bookNumber": 53,
+    "testament": "new",
+    "en": "2 Thessalonians",
+    "ru": "2 Фессалоникийцам",
+    "clue": "A sturdy wooden workbench with carpenter's tools, freshly baked warm bread, and a glowing steady hourglass"
+  },
+  {
+    "id": "bb084",
+    "file": "bb084.webp",
+    "bookKey": "1_timothy",
+    "bookNumber": 54,
+    "testament": "new",
+    "en": "1 Timothy",
+    "ru": "1 Тимофею",
+    "clue": "A glowing wooden relay baton being passed from a weathered older hand to a strong young hand beside a golden oil lamp"
+  },
+  {
+    "id": "bb085",
+    "file": "bb085.webp",
+    "bookKey": "2_timothy",
+    "bookNumber": 55,
+    "testament": "new",
+    "en": "2 Timothy",
+    "ru": "2 Тимофею",
+    "clue": "A heavy folded woolen winter cloak, rolled blank parchment scrolls, and a glowing golden victor's crown on a stone prison bench"
+  },
+  {
+    "id": "bb086",
+    "file": "bb086.webp",
+    "bookKey": "titus",
+    "bookNumber": 56,
+    "testament": "new",
+    "en": "Titus",
+    "ru": "К Титу",
+    "clue": "A sunlit Greek island coastline of whitewashed stone houses overlooking the sparkling turquoise sea with an anchor resting on the pier"
+  },
+  {
+    "id": "bb087",
+    "file": "bb087.webp",
+    "bookKey": "philemon",
+    "bookNumber": 57,
+    "testament": "new",
+    "en": "Philemon",
+    "ru": "К Филимону",
+    "clue": "A folded blank parchment letter sealed with crimson wax resting atop a broken iron wrist shackle beside an open wooden doorway"
+  },
+  {
+    "id": "bb088",
+    "file": "bb088.webp",
+    "bookKey": "hebrews",
+    "bookNumber": 58,
+    "testament": "new",
+    "en": "Hebrews",
+    "ru": "К Евреям",
+    "clue": "A heavy iron ship's anchor whose rope rises upward into luminous clouds through a parted purple-and-gold temple curtain"
+  },
+  {
+    "id": "bb089",
+    "file": "bb089.webp",
+    "bookKey": "hebrews",
+    "bookNumber": 58,
+    "testament": "new",
+    "en": "Hebrews",
+    "ru": "К Евреям",
+    "clue": "A grand ancient amphitheater filled with luminous misty clouds surrounding a single sunlit running lane"
+  },
+  {
+    "id": "bb090",
+    "file": "bb090.webp",
+    "bookKey": "james",
+    "bookNumber": 59,
+    "testament": "new",
+    "en": "James",
+    "ru": "Иакова",
+    "clue": "A small wooden ship's rudder and a horse's steel bit resting beside a single flickering match flame"
+  },
+  {
+    "id": "bb091",
+    "file": "bb091.webp",
+    "bookKey": "james",
+    "bookNumber": 59,
+    "testament": "new",
+    "en": "James",
+    "ru": "Иакова",
+    "clue": "A clear vintage mirror reflecting a sunlit face while beside it a single wildflower blooms in warm morning mist"
+  },
+  {
+    "id": "bb092",
+    "file": "bb092.webp",
+    "bookKey": "1_peter",
+    "bookNumber": 60,
+    "testament": "new",
+    "en": "1 Peter",
+    "ru": "1 Петра",
+    "clue": "A roaring lion prowling in dark twilight shadows opposite a gleaming refined gold ingot glowing warmly in a stone furnace"
+  },
+  {
+    "id": "bb093",
+    "file": "bb093.webp",
+    "bookKey": "1_peter",
+    "bookNumber": 60,
+    "testament": "new",
+    "en": "1 Peter",
+    "ru": "1 Петра",
+    "clue": "Glowing living carved white cornerstones fitting seamlessly together to form a luminous temple wall"
+  },
+  {
+    "id": "bb094",
+    "file": "bb094.webp",
+    "bookKey": "2_peter",
+    "bookNumber": 61,
+    "testament": "new",
+    "en": "2 Peter",
+    "ru": "2 Петра",
+    "clue": "A brilliant morning star rising over a dark ocean horizon as a single small lamp burns steadily on a rocky cliff"
+  },
+  {
+    "id": "bb095",
+    "file": "bb095.webp",
+    "bookKey": "1_john",
+    "bookNumber": 62,
+    "testament": "new",
+    "en": "1 John",
+    "ru": "1 Иоанна",
+    "clue": "A pure radiant beam of white light cutting cleanly through a dark room to illuminate a warm glowing crystal heart"
+  },
+  {
+    "id": "bb096",
+    "file": "bb096.webp",
+    "bookKey": "2_john",
+    "bookNumber": 63,
+    "testament": "new",
+    "en": "2 John",
+    "ru": "2 Иоанна",
+    "clue": "A single neatly rolled blank papyrus scroll tied with a crimson ribbon resting on a stone threshold beside an open welcoming door"
+  },
+  {
+    "id": "bb097",
+    "file": "bb097.webp",
+    "bookKey": "3_john",
+    "bookNumber": 64,
+    "testament": "new",
+    "en": "3 John",
+    "ru": "3 Иоанна",
+    "clue": "A warmly lit guest table set with fresh bread, olives, water pitcher, and a traveler's walking staff leaning against the chair"
+  },
+  {
+    "id": "bb098",
+    "file": "bb098.webp",
+    "bookKey": "jude",
+    "bookNumber": 65,
+    "testament": "new",
+    "en": "Jude",
+    "ru": "Иуды",
+    "clue": "A dramatic stormy ocean with wild foaming waves beneath wandering shooting stars and a solitary ancient lighthouse standing firm"
+  },
+  {
+    "id": "bb099",
+    "file": "bb099.webp",
+    "bookKey": "revelation",
+    "bookNumber": 66,
+    "testament": "new",
+    "en": "Revelation",
+    "ru": "Откровение",
+    "clue": "An ornate ancient blank scroll sealed with seven gleaming crimson wax seals resting beside seven golden lampstands"
+  },
+  {
+    "id": "bb100",
+    "file": "bb100.webp",
+    "bookKey": "revelation",
+    "bookNumber": 66,
+    "testament": "new",
+    "en": "Revelation",
+    "ru": "Откровение",
+    "clue": "Four dramatic silhouetted horses - white, fiery red, midnight black, and pale green - galloping across stormy golden clouds"
+  }
+]
