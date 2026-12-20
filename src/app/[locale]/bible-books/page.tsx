@@ -38,6 +38,7 @@ export default function BibleBooksQuizPage() {
   const t = useTranslations("bibleBooks");
   const nav = useTranslations("nav");
   const books = useTranslations("bibleBookNames");
+  const explanations = useTranslations("bibleBookExplanations");
   const diff = useTranslations("difficulty");
   const settings = useTranslations("settings");
 
@@ -100,6 +101,7 @@ export default function BibleBooksQuizPage() {
 
   const currentQuestion = questions[currentIndex];
   const bookName = currentQuestion ? books(currentQuestion.bookKey) : "";
+  const explanation = currentQuestion ? explanations(currentQuestion.id) : "";
 
   return (
     <div className="wrap">
@@ -221,10 +223,23 @@ export default function BibleBooksQuizPage() {
           </div>
 
           {phase === "revealed" && (
-            <div style={{ textAlign: "center", marginBottom: 16 }}>
-              <h1 className="big-question selfie-q">
+            <div style={{ textAlign: "center", marginBottom: 12 }}>
+              <h1 className="big-question selfie-q" style={{ marginBottom: 8 }}>
                 <span className="hero-name">{bookName}</span>
               </h1>
+              <p
+                style={{
+                  fontSize: "clamp(18px, 3vw, 28px)",
+                  color: "rgba(255,255,255,0.92)",
+                  maxWidth: 800,
+                  margin: "0 auto",
+                  lineHeight: 1.5,
+                  fontWeight: 500,
+                  textShadow: "0 2px 8px rgba(0,0,0,0.5)",
+                }}
+              >
+                {explanation}
+              </p>
             </div>
           )}
 
