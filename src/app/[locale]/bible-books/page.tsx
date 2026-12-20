@@ -7,6 +7,7 @@ import Link from "next/link";
 import bibleBooks from "@/data/bible-books.json";
 
 type Testament = "all" | "old" | "new";
+type Difficulty = "easy" | "medium" | "hard" | "mixed";
 
 interface BibleBookEntry {
   id: string;
@@ -17,6 +18,7 @@ interface BibleBookEntry {
   en: string;
   ru: string;
   clue: string;
+  difficulty: "easy" | "medium" | "hard";
 }
 
 type Phase = "config" | "playing" | "revealed" | "ended";
@@ -36,18 +38,24 @@ export default function BibleBooksQuizPage() {
   const t = useTranslations("bibleBooks");
   const nav = useTranslations("nav");
   const books = useTranslations("bibleBookNames");
+  const diff = useTranslations("difficulty");
+  const settings = useTranslations("settings");
 
   const [phase, setPhase] = useState<Phase>("config");
   const [testament, setTestament] = useState<Testament>("all");
+  const [difficulty, setDifficulty] = useState<Difficulty>("easy");
   const [questionsCount, setQuestionsCount] = useState(10);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [questions, setQuestions] = useState<BibleBookEntry[]>([]);
 
   const filteredEntries = useMemo(() => {
     const entries = bibleBooks as BibleBookEntry[];
-    if (testament === "all") return entries;
-    return entries.filter((e) => e.testament === testament);
-  }, [testament]);
+    return entries.filter((e) => {
+      const testamentMatch = testament === "all" || e.testament === testament;
+      const difficultyMatch = difficulty === "mixed" || e.difficulty === difficulty;
+      return testamentMatch && difficultyMatch;
+    });
+  }, [testament, difficulty]);
 
   const maxQuestions = useMemo(() => {
     return Math.min(filteredEntries.length, 50);
@@ -144,6 +152,23 @@ export default function BibleBooksQuizPage() {
 
           <div style={{ marginBottom: 24 }}>
             <label style={{ display: "block", marginBottom: 12, fontWeight: 700 }}>
+              {settings("difficulty.label")}
+            </label>
+            <div className="flex" style={{ justifyContent: "flex-start" }}>
+              {(["easy", "medium", "hard", "mixed"] as const).map((val) => (
+                <button
+                  key={val}
+                  className={`setting-btn ${difficulty === val ? "active" : ""}`}
+                  onClick={() => setDifficulty(val)}
+                >
+                  {diff(val)}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div style={{ marginBottom: 24 }}>
+            <label style={{ display: "block", marginBottom: 12, fontWeight: 700 }}>
               {t("questionsCount")}: {questionsCount}
             </label>
             <div className="flex" style={{ justifyContent: "flex-start", gap: 8 }}>
@@ -196,9 +221,11 @@ export default function BibleBooksQuizPage() {
           </div>
 
           {phase === "revealed" && (
-            <h1 className="big-question selfie-q">
-              <span className="hero-name">{bookName}</span>
-            </h1>
+            <div style={{ textAlign: "center", marginBottom: 16 }}>
+              <h1 className="big-question selfie-q">
+                <span className="hero-name">{bookName}</span>
+              </h1>
+            </div>
           )}
 
           <div style={{ position: "relative", width: "100%", maxWidth: 800 }}>
