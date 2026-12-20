@@ -7,7 +7,8 @@
     "testament": "old",
     "en": "Genesis",
     "ru": "Бытие",
-    "clue": "A single minimalist glowing power-on symbol button on a sleek matte dark surface (the very beginning)"
+    "clue": "A single minimalist glowing power-on symbol button on a sleek matte dark surface (the very beginning)",
+    "difficulty": "hard"
   },
   {
     "id": "bb002",
@@ -17,7 +18,8 @@
     "testament": "old",
     "en": "Genesis",
     "ru": "Бытие",
-    "clue": "A tiny pale green sprout pushing up through a cracked dark clay floor tile in morning light (origin of life)"
+    "clue": "A tiny pale green sprout pushing up through a cracked dark clay floor tile in morning light (origin of life)",
+    "difficulty": "hard"
   },
   {
     "id": "bb003",
@@ -27,7 +29,8 @@
     "testament": "old",
     "en": "Exodus",
     "ru": "Исход",
-    "clue": "Glowing green emergency exit pictogram sign (running figure and arrow, no text) above a dark closed doorway"
+    "clue": "Glowing green emergency exit pictogram sign (running figure and arrow, no text) above a dark closed doorway",
+    "difficulty": "medium"
   },
   {
     "id": "bb004",
@@ -37,7 +40,8 @@
     "testament": "old",
     "en": "Exodus",
     "ru": "Исход",
-    "clue": "A single packed vintage leather suitcase left beside an open unlocked front door (departure)"
+    "clue": "A single packed vintage leather suitcase left beside an open unlocked front door (departure)",
+    "difficulty": "hard"
   },
   {
     "id": "bb005",
@@ -47,7 +51,8 @@
     "testament": "old",
     "en": "Leviticus",
     "ru": "Левит",
-    "clue": "A single pristine white ceramic washing basin and folded linen towel on a stone counter (ritual purity)"
+    "clue": "A single pristine white ceramic washing basin and folded linen towel on a stone counter (ritual purity)",
+    "difficulty": "hard"
   },
   {
     "id": "bb006",
@@ -57,7 +62,8 @@
     "testament": "old",
     "en": "Numbers",
     "ru": "Числа",
-    "clue": "A torn strip of aged paper displaying the universal numerals 1 through 12 on a quiet wooden desk"
+    "clue": "A torn strip of aged paper displaying the universal numerals 1 through 12 on a quiet wooden desk",
+    "difficulty": "hard"
   },
   {
     "id": "bb007",
@@ -67,7 +73,8 @@
     "testament": "old",
     "en": "Numbers",
     "ru": "Числа",
-    "clue": "A minimalist vintage mechanical hand tally clicker resting alone on a neutral linen surface"
+    "clue": "A minimalist vintage mechanical hand tally clicker resting alone on a neutral linen surface",
+    "difficulty": "hard"
   },
   {
     "id": "bb008",
@@ -77,7 +84,8 @@
     "testament": "old",
     "en": "Deuteronomy",
     "ru": "Второзаконие",
-    "clue": "Two identical blank hardcover law-style volumes stacked neatly one directly atop the other (the second law)"
+    "clue": "Two identical blank hardcover law-style volumes stacked neatly one directly atop the other (the second law)",
+    "difficulty": "hard"
   },
   {
     "id": "bb009",
@@ -87,7 +95,8 @@
     "testament": "old",
     "en": "Joshua",
     "ru": "Иисус Навин",
-    "clue": "A single vintage brass pocket compass resting open on a smooth river stone (leading into new territory)"
+    "clue": "A single vintage brass pocket compass resting open on a smooth river stone (leading into new territory)",
+    "difficulty": "hard"
   },
   {
     "id": "bb010",
@@ -97,7 +106,8 @@
     "testament": "old",
     "en": "Joshua",
     "ru": "Иисус Навин",
-    "clue": "A single coil of bright scarlet rope hanging neatly from a brass hook on a pale plaster wall (Rahab's cord)"
+    "clue": "A single coil of bright scarlet rope hanging neatly from a brass hook on a pale plaster wall (Rahab's cord)",
+    "difficulty": "hard"
   },
   {
     "id": "bb011",
@@ -107,7 +117,8 @@
     "testament": "old",
     "en": "Judges",
     "ru": "Книга Судей",
-    "clue": "A single tailored black judicial robe hanging quietly on a minimalist wooden coat stand"
+    "clue": "A single tailored black judicial robe hanging quietly on a minimalist wooden coat stand",
+    "difficulty": "hard"
   },
   {
     "id": "bb012",
@@ -117,7 +128,8 @@
     "testament": "old",
     "en": "Judges",
     "ru": "Книга Судей",
-    "clue": "A pair of antique brass barber shears resting beside a single cut lock of dark hair on marble (Samson)"
+    "clue": "A pair of antique brass barber shears resting beside a single cut lock of dark hair on marble (Samson)",
+    "difficulty": "hard"
   },
   {
     "id": "bb013",
@@ -127,7 +139,8 @@
     "testament": "old",
     "en": "Ruth",
     "ru": "Руфь",
-    "clue": "Three stray golden stalks of barley lying left behind on a clean stone floor (gleaning)"
+    "clue": "Three stray golden stalks of barley lying left behind on a clean stone floor (gleaning)",
+    "difficulty": "hard"
   },
   {
     "id": "bb014",
@@ -137,7 +150,8 @@
     "testament": "old",
     "en": "Ruth",
     "ru": "Руфь",
-    "clue": "A single worn leather sandal sitting alone on a stone bench (the kinsman-redeemer custom)"
+    "clue": "A single worn leather sandal sitting alone on a stone bench (the kinsman-redeemer custom)",
+    "difficulty": "hard"
   },
   {
     "id": "bb015",
@@ -147,7 +161,8 @@
     "testament": "old",
     "en": "1 Samuel",
     "ru": "1 Царств",
-    "clue": "A single small smooth grey river pebble sitting centered on a white studio pedestal (David's stone)"
+    "clue": "A single small smooth grey river pebble sitting centered on a white studio pedestal (David's stone)",
+    "difficulty": "hard"
   },
   {
     "id": "bb016",
@@ -157,7 +172,8 @@
     "testament": "old",
     "en": "1 Samuel",
     "ru": "1 Царств",
-    "clue": "A single drop of golden olive oil suspended from the spout of a minimalist ceramic cruet (anointing the first king)"
+    "clue": "A single drop of golden olive oil suspended from the spout of a minimalist ceramic cruet (anointing the first king)",
+    "difficulty": "hard"
   },
   {
     "id": "bb017",
@@ -167,7 +183,8 @@
     "testament": "old",
     "en": "2 Samuel",
     "ru": "2 Царств",
-    "clue": "A single white chess pawn casting the tall dramatic shadow of a chess king on a wooden board (shepherd becoming king)"
+    "clue": "A single white chess pawn casting the tall dramatic shadow of a chess king on a wooden board (shepherd becoming king)",
+    "difficulty": "hard"
   },
   {
     "id": "bb018",
@@ -177,7 +194,8 @@
     "testament": "old",
     "en": "2 Samuel",
     "ru": "2 Царств",
-    "clue": "A single small porcelain lamb figurine standing alone on a sunlit windowsill (Nathan's parable)"
+    "clue": "A single small porcelain lamb figurine standing alone on a sunlit windowsill (Nathan's parable)",
+    "difficulty": "hard"
   },
   {
     "id": "bb019",
@@ -187,7 +205,8 @@
     "testament": "old",
     "en": "1 Kings",
     "ru": "3 Царств",
-    "clue": "A single polished brass chess king piece standing centered on a dark slate table"
+    "clue": "A single polished brass chess king piece standing centered on a dark slate table",
+    "difficulty": "hard"
   },
   {
     "id": "bb020",
@@ -197,7 +216,8 @@
     "testament": "old",
     "en": "1 Kings",
     "ru": "3 Царств",
-    "clue": "A single black raven perched quietly on a bare desert branch holding a crust of bread (Elijah fed by ravens)"
+    "clue": "A single black raven perched quietly on a bare desert branch holding a crust of bread (Elijah fed by ravens)",
+    "difficulty": "hard"
   },
   {
     "id": "bb021",
@@ -207,7 +227,8 @@
     "testament": "old",
     "en": "2 Kings",
     "ru": "4 Царств",
-    "clue": "A single heavy woven wool cloak folded neatly on a grassy riverbank with nobody around (Elijah's mantle left behind)"
+    "clue": "A single heavy woven wool cloak folded neatly on a grassy riverbank with nobody around (Elijah's mantle left behind)",
+    "difficulty": "hard"
   },
   {
     "id": "bb022",
@@ -217,7 +238,8 @@
     "testament": "old",
     "en": "2 Kings",
     "ru": "4 Царств",
-    "clue": "A single iron axe head mysteriously floating on the calm surface of a clear pond (Elisha's floating axe head)"
+    "clue": "A single iron axe head mysteriously floating on the calm surface of a clear pond (Elisha's floating axe head)",
+    "difficulty": "hard"
   },
   {
     "id": "bb023",
@@ -227,7 +249,8 @@
     "testament": "old",
     "en": "1 Chronicles",
     "ru": "1 Паралипоменон",
-    "clue": "A neatly stacked pile of vintage blank linen archival ledger books tied with twine (historical records)"
+    "clue": "A neatly stacked pile of vintage blank linen archival ledger books tied with twine (historical records)",
+    "difficulty": "hard"
   },
   {
     "id": "bb024",
@@ -237,7 +260,8 @@
     "testament": "old",
     "en": "2 Chronicles",
     "ru": "2 Паралипоменон",
-    "clue": "A single minimalist wooden museum display case holding a miniature architectural model of a classical portico"
+    "clue": "A single minimalist wooden museum display case holding a miniature architectural model of a classical portico",
+    "difficulty": "hard"
   },
   {
     "id": "bb025",
@@ -247,7 +271,8 @@
     "testament": "old",
     "en": "Ezra",
     "ru": "Ездра",
-    "clue": "A pair of round antique brass reading spectacles resting atop a tightly rolled blank parchment scroll (the scribe)"
+    "clue": "A pair of round antique brass reading spectacles resting atop a tightly rolled blank parchment scroll (the scribe)",
+    "difficulty": "hard"
   },
   {
     "id": "bb026",
@@ -257,7 +282,8 @@
     "testament": "old",
     "en": "Nehemiah",
     "ru": "Неемия",
-    "clue": "A single red clay brick with fresh grey wet mortar and a small yellow spirit level resting on top (rebuilding)"
+    "clue": "A single red clay brick with fresh grey wet mortar and a small yellow spirit level resting on top (rebuilding)",
+    "difficulty": "hard"
   },
   {
     "id": "bb027",
@@ -267,7 +293,8 @@
     "testament": "old",
     "en": "Esther",
     "ru": "Есфирь",
-    "clue": "A single carved white ivory chess queen piece standing alone on a blush marble surface"
+    "clue": "A single carved white ivory chess queen piece standing alone on a blush marble surface",
+    "difficulty": "hard"
   },
   {
     "id": "bb028",
@@ -277,7 +304,8 @@
     "testament": "old",
     "en": "Esther",
     "ru": "Есфирь",
-    "clue": "A single antique faceted crystal perfume flacon with a golden stopper resting on silk (the queen's preparation)"
+    "clue": "A single antique faceted crystal perfume flacon with a golden stopper resting on silk (the queen's preparation)",
+    "difficulty": "hard"
   },
   {
     "id": "bb029",
@@ -287,7 +315,8 @@
     "testament": "old",
     "en": "Job",
     "ru": "Иов",
-    "clue": "A cracked dark ceramic bowl carefully mended along its fractures with gleaming gold kintsugi seams"
+    "clue": "A cracked dark ceramic bowl carefully mended along its fractures with gleaming gold kintsugi seams",
+    "difficulty": "hard"
   },
   {
     "id": "bb030",
@@ -297,7 +326,8 @@
     "testament": "old",
     "en": "Job",
     "ru": "Иов",
-    "clue": "An antique brass wall barometer whose dark needle points sharply toward a tiny storm-cloud icon (no words)"
+    "clue": "An antique brass wall barometer whose dark needle points sharply toward a tiny storm-cloud icon (no words)",
+    "difficulty": "hard"
   },
   {
     "id": "bb031",
@@ -307,7 +337,8 @@
     "testament": "old",
     "en": "Psalms",
     "ru": "Псалтирь",
-    "clue": "A single gleaming silver musical tuning fork standing upright on a warm walnut tabletop"
+    "clue": "A single gleaming silver musical tuning fork standing upright on a warm walnut tabletop",
+    "difficulty": "hard"
   },
   {
     "id": "bb032",
@@ -317,7 +348,8 @@
     "testament": "old",
     "en": "Psalms",
     "ru": "Псалтирь",
-    "clue": "A classic dark wooden pyramid metronome ticking gently on a quiet sunlit piano bench"
+    "clue": "A classic dark wooden pyramid metronome ticking gently on a quiet sunlit piano bench",
+    "difficulty": "hard"
   },
   {
     "id": "bb033",
@@ -327,7 +359,8 @@
     "testament": "old",
     "en": "Proverbs",
     "ru": "Притчи",
-    "clue": "A single golden fortune cookie cracked gently open with a blank cream paper slip peeking out"
+    "clue": "A single golden fortune cookie cracked gently open with a blank cream paper slip peeking out",
+    "difficulty": "hard"
   },
   {
     "id": "bb034",
@@ -337,7 +370,8 @@
     "testament": "old",
     "en": "Proverbs",
     "ru": "Притчи",
-    "clue": "A single round pair of tortoiseshell eyeglasses resting neatly on a minimalist wooden owl sculpture"
+    "clue": "A single round pair of tortoiseshell eyeglasses resting neatly on a minimalist wooden owl sculpture",
+    "difficulty": "hard"
   },
   {
     "id": "bb035",
@@ -347,7 +381,8 @@
     "testament": "old",
     "en": "Ecclesiastes",
     "ru": "Екклесиаст",
-    "clue": "Iridescent soap bubbles floating and bursting into mist beside a minimalist glass hourglass"
+    "clue": "Iridescent soap bubbles floating and bursting into mist beside a minimalist glass hourglass",
+    "difficulty": "medium"
   },
   {
     "id": "bb036",
@@ -357,7 +392,8 @@
     "testament": "old",
     "en": "Song of Solomon",
     "ru": "Песнь Песней",
-    "clue": "Two plain gold wedding bands linked delicately together on a single deep red rose petal"
+    "clue": "Two plain gold wedding bands linked delicately together on a single deep red rose petal",
+    "difficulty": "hard"
   },
   {
     "id": "bb037",
@@ -367,7 +403,8 @@
     "testament": "old",
     "en": "Isaiah",
     "ru": "Исаия",
-    "clue": "A single small glowing orange charcoal ember resting on a clean dark slate coaster (the coal that touched Isaiah's lips)"
+    "clue": "A single small glowing orange charcoal ember resting on a clean dark slate coaster (the coal that touched Isaiah's lips)",
+    "difficulty": "hard"
   },
   {
     "id": "bb038",
@@ -377,7 +414,8 @@
     "testament": "old",
     "en": "Isaiah",
     "ru": "Исаия",
-    "clue": "A fresh tiny green twig sprouting out of the side of a cut weathered wooden tree stump"
+    "clue": "A fresh tiny green twig sprouting out of the side of a cut weathered wooden tree stump",
+    "difficulty": "hard"
   },
   {
     "id": "bb039",
@@ -387,7 +425,8 @@
     "testament": "old",
     "en": "Jeremiah",
     "ru": "Иеремия",
-    "clue": "A single wet lump of raw grey potter's clay resting centered on a clean wooden pottery wheel"
+    "clue": "A single wet lump of raw grey potter's clay resting centered on a clean wooden pottery wheel",
+    "difficulty": "hard"
   },
   {
     "id": "bb040",
@@ -397,7 +436,8 @@
     "testament": "old",
     "en": "Jeremiah",
     "ru": "Иеремия",
-    "clue": "A single pale-pink flowering almond twig placed in a minimal clear glass vase (the almond branch vision)"
+    "clue": "A single pale-pink flowering almond twig placed in a minimal clear glass vase (the almond branch vision)",
+    "difficulty": "hard"
   },
   {
     "id": "bb041",
@@ -407,7 +447,8 @@
     "testament": "old",
     "en": "Lamentations",
     "ru": "Плач Иеремии",
-    "clue": "A minimalist white tissue box sitting alone on a windowsill streaked with quiet rain droplets"
+    "clue": "A minimalist white tissue box sitting alone on a windowsill streaked with quiet rain droplets",
+    "difficulty": "hard"
   },
   {
     "id": "bb042",
@@ -417,7 +458,8 @@
     "testament": "old",
     "en": "Ezekiel",
     "ru": "Иезекииль",
-    "clue": "A delicate brass gyroscope with concentric rotating rings spinning upright on a marble table (wheels within wheels)"
+    "clue": "A delicate brass gyroscope with concentric rotating rings spinning upright on a marble table (wheels within wheels)",
+    "difficulty": "hard"
   },
   {
     "id": "bb043",
@@ -427,7 +469,8 @@
     "testament": "old",
     "en": "Ezekiel",
     "ru": "Иезекииль",
-    "clue": "A single clean white anatomical rib bone resting quietly on smooth pale desert sand (valley of dry bones)"
+    "clue": "A single clean white anatomical rib bone resting quietly on smooth pale desert sand (valley of dry bones)",
+    "difficulty": "hard"
   },
   {
     "id": "bb044",
@@ -437,7 +480,8 @@
     "testament": "old",
     "en": "Daniel",
     "ru": "Даниил",
-    "clue": "A single brass wall plaque shaped like a calm lion's face mounted on a quiet stone door"
+    "clue": "A single brass wall plaque shaped like a calm lion's face mounted on a quiet stone door",
+    "difficulty": "hard"
   },
   {
     "id": "bb045",
@@ -447,7 +491,8 @@
     "testament": "old",
     "en": "Daniel",
     "ru": "Даниил",
-    "clue": "A minimalist open wooden window facing a sunlit sky with a single folded prayer rug beneath it (praying toward Jerusalem)"
+    "clue": "A minimalist open wooden window facing a sunlit sky with a single folded prayer rug beneath it (praying toward Jerusalem)",
+    "difficulty": "hard"
   },
   {
     "id": "bb046",
@@ -457,7 +502,8 @@
     "testament": "old",
     "en": "Hosea",
     "ru": "Осия",
-    "clue": "A single gold wedding ring visibly split in two halves being joined back together with a jeweler's tiny gold solder point"
+    "clue": "A single gold wedding ring visibly split in two halves being joined back together with a jeweler's tiny gold solder point",
+    "difficulty": "hard"
   },
   {
     "id": "bb047",
@@ -467,7 +513,8 @@
     "testament": "old",
     "en": "Joel",
     "ru": "Иоиль",
-    "clue": "A single detailed bronze-green locust resting quietly on a bare chewed wheat stalk against a pale studio backdrop"
+    "clue": "A single detailed bronze-green locust resting quietly on a bare chewed wheat stalk against a pale studio backdrop",
+    "difficulty": "hard"
   },
   {
     "id": "bb048",
@@ -477,7 +524,8 @@
     "testament": "old",
     "en": "Amos",
     "ru": "Амос",
-    "clue": "A single pointed brass plumb bob suspended on a taut white string hanging dead straight against a subtle leaning brick wall"
+    "clue": "A single pointed brass plumb bob suspended on a taut white string hanging dead straight against a subtle leaning brick wall",
+    "difficulty": "hard"
   },
   {
     "id": "bb049",
@@ -487,7 +535,8 @@
     "testament": "old",
     "en": "Obadiah",
     "ru": "Авдий",
-    "clue": "A single large brown eagle feather resting alone on a smooth rose-red sandstone rock (Edom's pride among the cliffs)"
+    "clue": "A single large brown eagle feather resting alone on a smooth rose-red sandstone rock (Edom's pride among the cliffs)",
+    "difficulty": "hard"
   },
   {
     "id": "bb050",
@@ -497,7 +546,8 @@
     "testament": "old",
     "en": "Jonah",
     "ru": "Иона",
-    "clue": "A single wilted broad-leafed potted houseplant drooping sadly on a bright sunny windowsill (Jonah's withered plant)"
+    "clue": "A single wilted broad-leafed potted houseplant drooping sadly on a bright sunny windowsill (Jonah's withered plant)",
+    "difficulty": "hard"
   },
   {
     "id": "bb051",
@@ -507,7 +557,8 @@
     "testament": "old",
     "en": "Jonah",
     "ru": "Иона",
-    "clue": "A single red-and-white vintage cork fishing bobber floating alone on calm deep-blue water"
+    "clue": "A single red-and-white vintage cork fishing bobber floating alone on calm deep-blue water",
+    "difficulty": "hard"
   },
   {
     "id": "bb052",
@@ -517,7 +568,8 @@
     "testament": "old",
     "en": "Micah",
     "ru": "Михей",
-    "clue": "A sleek minimalist gardening trowel resting beside a bent dull antique dagger on a wooden bench (swords into plowshares)"
+    "clue": "A sleek minimalist gardening trowel resting beside a bent dull antique dagger on a wooden bench (swords into plowshares)",
+    "difficulty": "hard"
   },
   {
     "id": "bb053",
@@ -527,7 +579,8 @@
     "testament": "old",
     "en": "Nahum",
     "ru": "Наум",
-    "clue": "A single toppled sandstone chess rook lying on its side in a shallow puddle of water (the fall of Nineveh)"
+    "clue": "A single toppled sandstone chess rook lying on its side in a shallow puddle of water (the fall of Nineveh)",
+    "difficulty": "hard"
   },
   {
     "id": "bb054",
@@ -537,7 +590,8 @@
     "testament": "old",
     "en": "Habakkuk",
     "ru": "Аввакум",
-    "clue": "A pair of vintage brass binoculars resting quietly on a stone parapet facing a misty mountain horizon (standing on the watchtower)"
+    "clue": "A pair of vintage brass binoculars resting quietly on a stone parapet facing a misty mountain horizon (standing on the watchtower)",
+    "difficulty": "hard"
   },
   {
     "id": "bb055",
@@ -547,7 +601,8 @@
     "testament": "old",
     "en": "Zephaniah",
     "ru": "Софония",
-    "clue": "A single sleek modern flashlight beam cutting diagonally across a pitch-dark room (searching Jerusalem with lamps)"
+    "clue": "A single sleek modern flashlight beam cutting diagonally across a pitch-dark room (searching Jerusalem with lamps)",
+    "difficulty": "hard"
   },
   {
     "id": "bb056",
@@ -557,7 +612,8 @@
     "testament": "old",
     "en": "Haggai",
     "ru": "Аггей",
-    "clue": "A single worn canvas coin purse with a neat hole in the bottom and two coins fallen out beside it (earning wages to put in a bag with holes)"
+    "clue": "A single worn canvas coin purse with a neat hole in the bottom and two coins fallen out beside it (earning wages to put in a bag with holes)",
+    "difficulty": "hard"
   },
   {
     "id": "bb057",
@@ -567,7 +623,8 @@
     "testament": "old",
     "en": "Zechariah",
     "ru": "Захария",
-    "clue": "A single vintage silver tailor's measuring tape uncoiled slightly on a pale stone block (the measuring line for Jerusalem)"
+    "clue": "A single vintage silver tailor's measuring tape uncoiled slightly on a pale stone block (the measuring line for Jerusalem)",
+    "difficulty": "hard"
   },
   {
     "id": "bb058",
@@ -577,7 +634,8 @@
     "testament": "old",
     "en": "Zechariah",
     "ru": "Захария",
-    "clue": "A single sleek wooden carpenter's mallet resting beside a small olive branch on pale linen"
+    "clue": "A single sleek wooden carpenter's mallet resting beside a small olive branch on pale linen",
+    "difficulty": "hard"
   },
   {
     "id": "bb059",
@@ -587,7 +645,8 @@
     "testament": "old",
     "en": "Malachi",
     "ru": "Малахия",
-    "clue": "A small ceramic crucible glowing softly with pure molten mirror-like silver inside (the refiner's fire)"
+    "clue": "A small ceramic crucible glowing softly with pure molten mirror-like silver inside (the refiner's fire)",
+    "difficulty": "hard"
   },
   {
     "id": "bb060",
@@ -597,7 +656,8 @@
     "testament": "new",
     "en": "Matthew",
     "ru": "От Матфея",
-    "clue": "A single antique brass balance coin scale with one tiny gleaming silver coin on its pan (the tax collector)"
+    "clue": "A single antique brass balance coin scale with one tiny gleaming silver coin on its pan (the tax collector)",
+    "difficulty": "hard"
   },
   {
     "id": "bb061",
@@ -607,7 +667,8 @@
     "testament": "new",
     "en": "Matthew",
     "ru": "От Матфея",
-    "clue": "A single gleaming pearl resting alone inside a minimalist matte-black velvet jeweler's tray (pearl of great price)"
+    "clue": "A single gleaming pearl resting alone inside a minimalist matte-black velvet jeweler's tray (pearl of great price)",
+    "difficulty": "hard"
   },
   {
     "id": "bb062",
@@ -617,7 +678,8 @@
     "testament": "new",
     "en": "Mark",
     "ru": "От Марка",
-    "clue": "A single minimalist chrome stopwatch with its hand frozen just past zero (Mark's fast-paced 'immediately' gospel)"
+    "clue": "A single minimalist chrome stopwatch with its hand frozen just past zero (Mark's fast-paced 'immediately' gospel)",
+    "difficulty": "hard"
   },
   {
     "id": "bb063",
@@ -627,7 +689,8 @@
     "testament": "new",
     "en": "Mark",
     "ru": "От Марка",
-    "clue": "A small sculpted bronze winged lion figurine standing on a clean white marble shelf (traditional symbol of Mark)"
+    "clue": "A small sculpted bronze winged lion figurine standing on a clean white marble shelf (traditional symbol of Mark)",
+    "difficulty": "hard"
   },
   {
     "id": "bb064",
@@ -637,7 +700,8 @@
     "testament": "new",
     "en": "Luke",
     "ru": "От Луки",
-    "clue": "A single minimalist black-and-silver doctor's stethoscope coiled neatly on a pale oak table (the beloved physician)"
+    "clue": "A single minimalist black-and-silver doctor's stethoscope coiled neatly on a pale oak table (the beloved physician)",
+    "difficulty": "hard"
   },
   {
     "id": "bb065",
@@ -647,7 +711,8 @@
     "testament": "new",
     "en": "Luke",
     "ru": "От Луки",
-    "clue": "A single tiny antique silver coin resting on a sunlit wooden floor beside the bristles of a broom (parable of the lost coin)"
+    "clue": "A single tiny antique silver coin resting on a sunlit wooden floor beside the bristles of a broom (parable of the lost coin)",
+    "difficulty": "hard"
   },
   {
     "id": "bb066",
@@ -657,7 +722,8 @@
     "testament": "new",
     "en": "John",
     "ru": "От Иоанна",
-    "clue": "A single clear glass pitcher pouring pure water that subtly shifts into deep ruby wine mid-stream"
+    "clue": "A single clear glass pitcher pouring pure water that subtly shifts into deep ruby wine mid-stream",
+    "difficulty": "hard"
   },
   {
     "id": "bb067",
@@ -667,7 +733,8 @@
     "testament": "new",
     "en": "John",
     "ru": "От Иоанна",
-    "clue": "A single rustic round loaf of freshly baked sourdough bread resting on a dark wooden board in warm light (the Bread of Life)"
+    "clue": "A single rustic round loaf of freshly baked sourdough bread resting on a dark wooden board in warm light (the Bread of Life)",
+    "difficulty": "hard"
   },
   {
     "id": "bb068",
@@ -677,7 +744,8 @@
     "testament": "new",
     "en": "Acts",
     "ru": "Деяния",
-    "clue": "A pair of well-worn dusty running shoes resting atop an unfolded blank topographical travel map (missionary journeys)"
+    "clue": "A pair of well-worn dusty running shoes resting atop an unfolded blank topographical travel map (missionary journeys)",
+    "difficulty": "hard"
   },
   {
     "id": "bb069",
@@ -687,7 +755,8 @@
     "testament": "new",
     "en": "Acts",
     "ru": "Деяния",
-    "clue": "A single brass ship's compass needle spinning inside a minimalist wooden porthole frame (Paul's voyages)"
+    "clue": "A single brass ship's compass needle spinning inside a minimalist wooden porthole frame (Paul's voyages)",
+    "difficulty": "hard"
   },
   {
     "id": "bb070",
@@ -697,7 +766,8 @@
     "testament": "new",
     "en": "Romans",
     "ru": "К Римлянам",
-    "clue": "A minimalist white marble wall clock face featuring classic Roman numerals I through XII"
+    "clue": "A minimalist white marble wall clock face featuring classic Roman numerals I through XII",
+    "difficulty": "hard"
   },
   {
     "id": "bb071",
@@ -707,7 +777,8 @@
     "testament": "new",
     "en": "Romans",
     "ru": "К Римлянам",
-    "clue": "A single gleaming golden laurel wreath resting on a plain white fluted marble plinth"
+    "clue": "A single gleaming golden laurel wreath resting on a plain white fluted marble plinth",
+    "difficulty": "hard"
   },
   {
     "id": "bb072",
@@ -717,7 +788,8 @@
     "testament": "new",
     "en": "1 Corinthians",
     "ru": "1 Коринфянам",
-    "clue": "A single antique tarnished bronze hand mirror reflecting a softly blurred warm light (seeing through a glass darkly)"
+    "clue": "A single antique tarnished bronze hand mirror reflecting a softly blurred warm light (seeing through a glass darkly)",
+    "difficulty": "hard"
   },
   {
     "id": "bb073",
@@ -727,7 +799,8 @@
     "testament": "new",
     "en": "1 Corinthians",
     "ru": "1 Коринфянам",
-    "clue": "A single minimalist white ceramic jigsaw puzzle piece sitting apart from a neat small cluster of interlocking pieces (one body, many parts)"
+    "clue": "A single minimalist white ceramic jigsaw puzzle piece sitting apart from a neat small cluster of interlocking pieces (one body, many parts)",
+    "difficulty": "hard"
   },
   {
     "id": "bb074",
@@ -737,7 +810,8 @@
     "testament": "new",
     "en": "2 Corinthians",
     "ru": "2 Коринфянам",
-    "clue": "A plain chipped terracotta flower pot with a faint warm golden glow peeking out from a thin crack (treasure in jars of clay)"
+    "clue": "A plain chipped terracotta flower pot with a faint warm golden glow peeking out from a thin crack (treasure in jars of clay)",
+    "difficulty": "hard"
   },
   {
     "id": "bb075",
@@ -747,7 +821,8 @@
     "testament": "new",
     "en": "Galatians",
     "ru": "К Галатам",
-    "clue": "A minimalist open wooden birdcage door with one single white feather left on the perch inside (freedom)"
+    "clue": "A minimalist open wooden birdcage door with one single white feather left on the perch inside (freedom)",
+    "difficulty": "hard"
   },
   {
     "id": "bb076",
@@ -757,7 +832,8 @@
     "testament": "new",
     "en": "Galatians",
     "ru": "К Галатам",
-    "clue": "Nine distinct fresh colorful fruits arranged in a neat minimalist 3x3 grid on a clean white table (the ninefold Fruit of the Spirit)"
+    "clue": "Nine distinct fresh colorful fruits arranged in a neat minimalist 3x3 grid on a clean white table (the ninefold Fruit of the Spirit)",
+    "difficulty": "hard"
   },
   {
     "id": "bb077",
@@ -767,7 +843,8 @@
     "testament": "new",
     "en": "Ephesians",
     "ru": "К Ефесянам",
-    "clue": "A single heavy embossed brass belt buckle resting neatly on a minimalist stone shelf (belt of truth / armor of God)"
+    "clue": "A single heavy embossed brass belt buckle resting neatly on a minimalist stone shelf (belt of truth / armor of God)",
+    "difficulty": "hard"
   },
   {
     "id": "bb078",
@@ -777,7 +854,8 @@
     "testament": "new",
     "en": "Ephesians",
     "ru": "К Ефесянам",
-    "clue": "A single crisp white architectural blueprint paper folded neatly beside a lone carved marble cornerstone cube"
+    "clue": "A single crisp white architectural blueprint paper folded neatly beside a lone carved marble cornerstone cube",
+    "difficulty": "hard"
   },
   {
     "id": "bb079",
@@ -787,7 +865,8 @@
     "testament": "new",
     "en": "Philippians",
     "ru": "К Филиппийцам",
-    "clue": "A simple cheerful yellow smiley face chalked gently onto a rough grey brick wall (joy in hardship)"
+    "clue": "A simple cheerful yellow smiley face chalked gently onto a rough grey brick wall (joy in hardship)",
+    "difficulty": "hard"
   },
   {
     "id": "bb080",
@@ -797,7 +876,8 @@
     "testament": "new",
     "en": "Philippians",
     "ru": "К Филиппийцам",
-    "clue": "A single white silk finish-line ribbon stretched taut across an empty sunlit running lane (pressing toward the goal)"
+    "clue": "A single white silk finish-line ribbon stretched taut across an empty sunlit running lane (pressing toward the goal)",
+    "difficulty": "hard"
   },
   {
     "id": "bb081",
@@ -807,7 +887,8 @@
     "testament": "new",
     "en": "Colossians",
     "ru": "К Колоссянам",
-    "clue": "A sleek brass astronomical armillary sphere resting quietly on a dark minimalist desk (all things held together in Him)"
+    "clue": "A sleek brass astronomical armillary sphere resting quietly on a dark minimalist desk (all things held together in Him)",
+    "difficulty": "hard"
   },
   {
     "id": "bb082",
@@ -817,7 +898,8 @@
     "testament": "new",
     "en": "1 Thessalonians",
     "ru": "1 Фессалоникийцам",
-    "clue": "A single minimalist matte-white vintage twin-bell alarm clock sitting on a quiet bedside table at dawn (stay awake and alert)"
+    "clue": "A single minimalist matte-white vintage twin-bell alarm clock sitting on a quiet bedside table at dawn (stay awake and alert)",
+    "difficulty": "hard"
   },
   {
     "id": "bb083",
@@ -827,7 +909,8 @@
     "testament": "new",
     "en": "2 Thessalonians",
     "ru": "2 Фессалоникийцам",
-    "clue": "A single pair of well-used canvas work gloves resting neatly beside a fresh small dinner roll on a wooden bench (if anyone will not work)"
+    "clue": "A single pair of well-used canvas work gloves resting neatly beside a fresh small dinner roll on a wooden bench (if anyone will not work)",
+    "difficulty": "hard"
   },
   {
     "id": "bb084",
@@ -837,7 +920,8 @@
     "testament": "new",
     "en": "1 Timothy",
     "ru": "1 Тимофею",
-    "clue": "A single anodized silver aluminum relay baton resting diagonally on a clean white track surface (passing the baton to a younger leader)"
+    "clue": "A single anodized silver aluminum relay baton resting diagonally on a clean white track surface (passing the baton to a younger leader)",
+    "difficulty": "hard"
   },
   {
     "id": "bb085",
@@ -847,7 +931,8 @@
     "testament": "new",
     "en": "2 Timothy",
     "ru": "2 Тимофею",
-    "clue": "A single thick folded charcoal wool winter coat resting quietly on a bare wooden bench (bring the cloak I left at Troas)"
+    "clue": "A single thick folded charcoal wool winter coat resting quietly on a bare wooden bench (bring the cloak I left at Troas)",
+    "difficulty": "hard"
   },
   {
     "id": "bb086",
@@ -857,7 +942,8 @@
     "testament": "new",
     "en": "Titus",
     "ru": "К Титу",
-    "clue": "A single bright cobalt-blue painted wooden Mediterranean shutter set into a sunlit whitewashed Crete stone wall"
+    "clue": "A single bright cobalt-blue painted wooden Mediterranean shutter set into a sunlit whitewashed Crete stone wall",
+    "difficulty": "hard"
   },
   {
     "id": "bb087",
@@ -867,7 +953,8 @@
     "testament": "new",
     "en": "Philemon",
     "ru": "К Филимону",
-    "clue": "A single tiny unlocked brass padlock resting beside a plain cream paper envelope sealed with a red wax dot (freeing Onesimus)"
+    "clue": "A single tiny unlocked brass padlock resting beside a plain cream paper envelope sealed with a red wax dot (freeing Onesimus)",
+    "difficulty": "hard"
   },
   {
     "id": "bb088",
@@ -877,7 +964,8 @@
     "testament": "new",
     "en": "Hebrews",
     "ru": "К Евреям",
-    "clue": "A minimalist small black knitted kippah resting neatly beside a simple brass seven-branched candlestick on linen"
+    "clue": "A minimalist small black knitted kippah resting neatly beside a simple brass seven-branched candlestick on linen",
+    "difficulty": "hard"
   },
   {
     "id": "bb089",
@@ -887,7 +975,8 @@
     "testament": "new",
     "en": "Hebrews",
     "ru": "К Евреям",
-    "clue": "A single miniature forged iron ship's anchor paperweight resting cleanly on a cloud-white marble desk (anchor for the soul)"
+    "clue": "A single miniature forged iron ship's anchor paperweight resting cleanly on a cloud-white marble desk (anchor for the soul)",
+    "difficulty": "hard"
   },
   {
     "id": "bb090",
@@ -897,7 +986,8 @@
     "testament": "new",
     "en": "James",
     "ru": "Иакова",
-    "clue": "A single small polished brass horse bridle bit resting alone on a clean pale oak surface (taming the tongue)"
+    "clue": "A single small polished brass horse bridle bit resting alone on a clean pale oak surface (taming the tongue)",
+    "difficulty": "hard"
   },
   {
     "id": "bb091",
@@ -907,7 +997,8 @@
     "testament": "new",
     "en": "James",
     "ru": "Иакова",
-    "clue": "A single tiny unlit wooden matchstick resting upright against a white ceramic block (how great a forest is set ablaze by such a small fire)"
+    "clue": "A single tiny unlit wooden matchstick resting upright against a white ceramic block (how great a forest is set ablaze by such a small fire)",
+    "difficulty": "hard"
   },
   {
     "id": "bb092",
@@ -917,7 +1008,8 @@
     "testament": "new",
     "en": "1 Peter",
     "ru": "1 Петра",
-    "clue": "A single classic black wrought-iron rooster weathervane silhouetted cleanly against a pale pastel dawn sky (Peter's rooster)"
+    "clue": "A single classic black wrought-iron rooster weathervane silhouetted cleanly against a pale pastel dawn sky (Peter's rooster)",
+    "difficulty": "hard"
   },
   {
     "id": "bb093",
@@ -927,7 +1019,8 @@
     "testament": "new",
     "en": "1 Peter",
     "ru": "1 Петра",
-    "clue": "A single rough-hewn grey granite building stone sitting alone on a clean gallery plinth (living stones)"
+    "clue": "A single rough-hewn grey granite building stone sitting alone on a clean gallery plinth (living stones)",
+    "difficulty": "hard"
   },
   {
     "id": "bb094",
@@ -937,7 +1030,8 @@
     "testament": "new",
     "en": "2 Peter",
     "ru": "2 Петра",
-    "clue": "A single tiny bright star glowing over a completely dark minimalist horizon line just before sunrise (the morning star rising)"
+    "clue": "A single tiny bright star glowing over a completely dark minimalist horizon line just before sunrise (the morning star rising)",
+    "difficulty": "hard"
   },
   {
     "id": "bb095",
@@ -947,7 +1041,8 @@
     "testament": "new",
     "en": "1 John",
     "ru": "1 Иоанна",
-    "clue": "A single minimalist white ceramic wall light switch flipped to the ON position in a dark room casting a soft warm glow"
+    "clue": "A single minimalist white ceramic wall light switch flipped to the ON position in a dark room casting a soft warm glow",
+    "difficulty": "hard"
   },
   {
     "id": "bb096",
@@ -957,7 +1052,8 @@
     "testament": "new",
     "en": "2 John",
     "ru": "2 Иоанна",
-    "clue": "A single antique brass hotel-style door chain latch fastened neatly across a slightly cracked wooden door (guarding the threshold)"
+    "clue": "A single antique brass hotel-style door chain latch fastened neatly across a slightly cracked wooden door (guarding the threshold)",
+    "difficulty": "hard"
   },
   {
     "id": "bb097",
@@ -967,7 +1063,8 @@
     "testament": "new",
     "en": "3 John",
     "ru": "3 Иоанна",
-    "clue": "A welcoming front porch with a single warm glowing porch lantern above a clean woven doormat (hospitality to travelers)"
+    "clue": "A welcoming front porch with a single warm glowing porch lantern above a clean woven doormat (hospitality to travelers)",
+    "difficulty": "hard"
   },
   {
     "id": "bb098",
@@ -977,7 +1074,8 @@
     "testament": "new",
     "en": "Jude",
     "ru": "Иуды",
-    "clue": "A single minimalist white lighthouse standing small and steady against a vast moody grey ocean horizon"
+    "clue": "A single minimalist white lighthouse standing small and steady against a vast moody grey ocean horizon",
+    "difficulty": "hard"
   },
   {
     "id": "bb099",
@@ -987,7 +1085,8 @@
     "testament": "new",
     "en": "Revelation",
     "ru": "Откровение",
-    "clue": "A person having a sudden epiphany with a glowing vintage lightbulb floating above their head"
+    "clue": "A person having a sudden epiphany with a glowing vintage lightbulb floating above their head",
+    "difficulty": "medium"
   },
   {
     "id": "bb100",
@@ -997,6 +1096,1107 @@
     "testament": "new",
     "en": "Revelation",
     "ru": "Откровение",
-    "clue": "A heavy crimson velvet theater curtain being gently parted open from the center to reveal bright golden stage light (unveiling)"
+    "clue": "A heavy crimson velvet theater curtain being gently parted open from the center to reveal bright golden stage light (unveiling)",
+    "difficulty": "hard"
+  },
+  {
+    "id": "bb101",
+    "file": "bb101.webp",
+    "bookKey": "genesis",
+    "bookNumber": 1,
+    "testament": "old",
+    "en": "Genesis",
+    "ru": "Бытие",
+    "clue": "A lush garden with a single glowing tree bearing golden fruit and a coiled emerald serpent at its roots",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb102",
+    "file": "bb102.webp",
+    "bookKey": "genesis",
+    "bookNumber": 1,
+    "testament": "old",
+    "en": "Genesis",
+    "ru": "Бытие",
+    "clue": "A wooden ark resting on a misty mountain peak as a white dove flies back carrying an olive twig under a vivid rainbow",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb103",
+    "file": "bb103.webp",
+    "bookKey": "exodus",
+    "bookNumber": 2,
+    "testament": "old",
+    "en": "Exodus",
+    "ru": "Исход",
+    "clue": "A desert thornbush ablaze with bright flames whose green leaves remain completely unburned, with a pair of dusty leather sandals left on the sand beside it",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb104",
+    "file": "bb104.webp",
+    "bookKey": "exodus",
+    "bookNumber": 2,
+    "testament": "old",
+    "en": "Exodus",
+    "ru": "Исход",
+    "clue": "Two towering translucent walls of turquoise ocean water standing apart to reveal a dry sandy seabed path between them",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb105",
+    "file": "bb105.webp",
+    "bookKey": "leviticus",
+    "bookNumber": 3,
+    "testament": "old",
+    "en": "Leviticus",
+    "ru": "Левит",
+    "clue": "A golden ornate priestly breastplate inlaid with twelve glowing gemstones beside a smoking bronze incense censer",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb106",
+    "file": "bb106.webp",
+    "bookKey": "numbers",
+    "bookNumber": 4,
+    "testament": "old",
+    "en": "Numbers",
+    "ru": "Числа",
+    "clue": "A weathered scroll displaying the universal numerals 1 through 12 arranged beside an ancient brass tally abacus",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb107",
+    "file": "bb107.webp",
+    "bookKey": "numbers",
+    "bookNumber": 4,
+    "testament": "old",
+    "en": "Numbers",
+    "ru": "Числа",
+    "clue": "A gleaming bronze serpent coiled around the top of a tall wooden pole rising above a sunlit desert camp of tents",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb108",
+    "file": "bb108.webp",
+    "bookKey": "deuteronomy",
+    "bookNumber": 5,
+    "testament": "old",
+    "en": "Deuteronomy",
+    "ru": "Второзаконие",
+    "clue": "Two smooth blank stone tablets resting on a rocky mountaintop overlooking a green fertile river valley in the distance",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb109",
+    "file": "bb109.webp",
+    "bookKey": "joshua",
+    "bookNumber": 6,
+    "testament": "old",
+    "en": "Joshua",
+    "ru": "Иисус Навин",
+    "clue": "Crumbling ancient stone city walls collapsing inward as seven curved ram's horn trumpets gleam in the foreground",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb110",
+    "file": "bb110.webp",
+    "bookKey": "joshua",
+    "bookNumber": 6,
+    "testament": "old",
+    "en": "Joshua",
+    "ru": "Иисус Навин",
+    "clue": "A vivid scarlet braided cord hanging down from a lone window in a tall ancient mudbrick wall at dusk",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb111",
+    "file": "bb111.webp",
+    "bookKey": "judges",
+    "bookNumber": 7,
+    "testament": "old",
+    "en": "Judges",
+    "ru": "Книга Судей",
+    "clue": "A polished dark wooden judge's gavel resting on a sound block on an aged parchment surface",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb112",
+    "file": "bb112.webp",
+    "bookKey": "judges",
+    "bookNumber": 7,
+    "testament": "old",
+    "en": "Judges",
+    "ru": "Книга Судей",
+    "clue": "Two colossal cracked stone temple pillars leaning apart with a shattered bronze chain and a lock of long dark hair on the floor",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb113",
+    "file": "bb113.webp",
+    "bookKey": "ruth",
+    "bookNumber": 8,
+    "testament": "old",
+    "en": "Ruth",
+    "ru": "Руфь",
+    "clue": "A woven wicker basket overflowing with freshly gleaned golden barley stalks resting in a sunlit harvest field",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb114",
+    "file": "bb114.webp",
+    "bookKey": "ruth",
+    "bookNumber": 8,
+    "testament": "old",
+    "en": "Ruth",
+    "ru": "Руфь",
+    "clue": "A single worn leather sandal placed on a stone bench at an ancient arched city gate beside a bundle of grain",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb115",
+    "file": "bb115.webp",
+    "bookKey": "1_samuel",
+    "bookNumber": 9,
+    "testament": "old",
+    "en": "1 Samuel",
+    "ru": "1 Царств",
+    "clue": "A woven leather shepherd's sling and five smooth grey river stones arranged beside a massive dented bronze helmet",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb116",
+    "file": "bb116.webp",
+    "bookKey": "1_samuel",
+    "bookNumber": 9,
+    "testament": "old",
+    "en": "1 Samuel",
+    "ru": "1 Царств",
+    "clue": "A carved ram's horn flask pouring shimmering golden olive oil beside a small wooden shepherd's harp",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb117",
+    "file": "bb117.webp",
+    "bookKey": "2_samuel",
+    "bookNumber": 10,
+    "testament": "old",
+    "en": "2 Samuel",
+    "ru": "2 Царств",
+    "clue": "A grand golden ark carried on long wooden poles approaching a sunlit stone hilltop citadel",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb118",
+    "file": "bb118.webp",
+    "bookKey": "2_samuel",
+    "bookNumber": 10,
+    "testament": "old",
+    "en": "2 Samuel",
+    "ru": "2 Царств",
+    "clue": "A single small white lamb standing alone in a courtyard opposite a lush hillside crowded with a rich flock of sheep",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb119",
+    "file": "bb119.webp",
+    "bookKey": "1_kings",
+    "bookNumber": 11,
+    "testament": "old",
+    "en": "1 Kings",
+    "ru": "3 Царств",
+    "clue": "A gleaming royal gold crown resting on a velvet cushion beside a balanced brass scale and a small wooden cradle",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb120",
+    "file": "bb120.webp",
+    "bookKey": "1_kings",
+    "bookNumber": 11,
+    "testament": "old",
+    "en": "1 Kings",
+    "ru": "3 Царств",
+    "clue": "A blazing pillar of fire descending from a dark sky onto a water-soaked stone altar surrounded by a trench on a mountain ridge",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb121",
+    "file": "bb121.webp",
+    "bookKey": "2_kings",
+    "bookNumber": 12,
+    "testament": "old",
+    "en": "2 Kings",
+    "ru": "4 Царств",
+    "clue": "A blazing chariot pulled by horses of pure fire ascending into a swirling golden whirlwind above a river",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb122",
+    "file": "bb122.webp",
+    "bookKey": "2_kings",
+    "bookNumber": 12,
+    "testament": "old",
+    "en": "2 Kings",
+    "ru": "4 Царств",
+    "clue": "A modest clay jar pouring an endless shimmering stream of olive oil into rows of dozens of empty earthen vessels",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb123",
+    "file": "bb123.webp",
+    "bookKey": "1_chronicles",
+    "bookNumber": 13,
+    "testament": "old",
+    "en": "1 Chronicles",
+    "ru": "1 Паралипоменон",
+    "clue": "An intricate branching family tree carved in gold relief rising from ancient roots toward a golden temple silhouette",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb124",
+    "file": "bb124.webp",
+    "bookKey": "2_chronicles",
+    "bookNumber": 14,
+    "testament": "old",
+    "en": "2 Chronicles",
+    "ru": "2 Паралипоменон",
+    "clue": "A magnificent newly built limestone and cedar temple with two tall bronze pillars and a luminous golden cloud filling its courtyard",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb125",
+    "file": "bb125.webp",
+    "bookKey": "ezra",
+    "bookNumber": 15,
+    "testament": "old",
+    "en": "Ezra",
+    "ru": "Ездра",
+    "clue": "A newly laid stone temple foundation with mason's plumb line and trowels beside an unrolled blank parchment scroll",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb126",
+    "file": "bb126.webp",
+    "bookKey": "nehemiah",
+    "bookNumber": 16,
+    "testament": "old",
+    "en": "Nehemiah",
+    "ru": "Неемия",
+    "clue": "A partially rebuilt stone city wall with a bricklayer's iron trowel crossed beside a gleaming bronze sword",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb127",
+    "file": "bb127.webp",
+    "bookKey": "esther",
+    "bookNumber": 17,
+    "testament": "old",
+    "en": "Esther",
+    "ru": "Есфирь",
+    "clue": "A slender golden royal scepter extended forward toward a delicate jeweled queen's diadem in a Persian marble palace",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb128",
+    "file": "bb128.webp",
+    "bookKey": "esther",
+    "bookNumber": 17,
+    "testament": "old",
+    "en": "Esther",
+    "ru": "Есфирь",
+    "clue": "A pair of ancient carved stone dice resting beside a sealed royal wax signet ring and a banquet goblet",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb129",
+    "file": "bb129.webp",
+    "bookKey": "job",
+    "bookNumber": 18,
+    "testament": "old",
+    "en": "Job",
+    "ru": "Иов",
+    "clue": "A solitary broken clay potsherd resting on a mound of grey ashes beneath a towering swirling storm whirlwind",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb130",
+    "file": "bb130.webp",
+    "bookKey": "job",
+    "bookNumber": 18,
+    "testament": "old",
+    "en": "Job",
+    "ru": "Иов",
+    "clue": "Three empty weathered wooden stools arranged in a quiet semicircle facing a lone heap of ashes under a vast starry sky",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb131",
+    "file": "bb131.webp",
+    "bookKey": "psalms",
+    "bookNumber": 19,
+    "testament": "old",
+    "en": "Psalms",
+    "ru": "Псалтирь",
+    "clue": "An ornate golden ten-stringed ancient harp glowing softly beside a still stream in a green pasture",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb132",
+    "file": "bb132.webp",
+    "bookKey": "psalms",
+    "bookNumber": 19,
+    "testament": "old",
+    "en": "Psalms",
+    "ru": "Псалтирь",
+    "clue": "A wooden shepherd's crook and a small glowing oil lamp resting on a mossy path beside a dark shadowy valley",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb133",
+    "file": "bb133.webp",
+    "bookKey": "proverbs",
+    "bookNumber": 20,
+    "testament": "old",
+    "en": "Proverbs",
+    "ru": "Притчи",
+    "clue": "A wise barn owl perched quietly beside a golden antique key and an open leather-bound blank notebook",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb134",
+    "file": "bb134.webp",
+    "bookKey": "proverbs",
+    "bookNumber": 20,
+    "testament": "old",
+    "en": "Proverbs",
+    "ru": "Притчи",
+    "clue": "A tiny diligent ant carrying a golden grain of wheat along a sunlit stone beside a shimmering honeycomb",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb135",
+    "file": "bb135.webp",
+    "bookKey": "ecclesiastes",
+    "bookNumber": 21,
+    "testament": "old",
+    "en": "Ecclesiastes",
+    "ru": "Екклесиаст",
+    "clue": "An antique glass hourglass with falling golden sand beside a delicate wisp of vanishing white smoke in a sunbeam",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb136",
+    "file": "bb136.webp",
+    "bookKey": "song_of_solomon",
+    "bookNumber": 22,
+    "testament": "old",
+    "en": "Song of Solomon",
+    "ru": "Песнь Песней",
+    "clue": "A blooming crimson rose and white valley lilies arranged beside split ruby pomegranates and two white doves",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb137",
+    "file": "bb137.webp",
+    "bookKey": "isaiah",
+    "bookNumber": 23,
+    "testament": "old",
+    "en": "Isaiah",
+    "ru": "Исаия",
+    "clue": "A single glowing red-hot ember held delicately in antique golden tongs against a cloud of temple incense",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb138",
+    "file": "bb138.webp",
+    "bookKey": "isaiah",
+    "bookNumber": 23,
+    "testament": "old",
+    "en": "Isaiah",
+    "ru": "Исаия",
+    "clue": "A gentle wolf and a small white lamb resting peacefully side by side beside a green shoot sprouting from a weathered tree stump",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb139",
+    "file": "bb139.webp",
+    "bookKey": "jeremiah",
+    "bookNumber": 24,
+    "testament": "old",
+    "en": "Jeremiah",
+    "ru": "Иеремия",
+    "clue": "A potter's wooden spinning wheel shaping a wet clay vessel beside a cracked discarded clay jar",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb140",
+    "file": "bb140.webp",
+    "bookKey": "jeremiah",
+    "bookNumber": 24,
+    "testament": "old",
+    "en": "Jeremiah",
+    "ru": "Иеремия",
+    "clue": "A heavy carved wooden ox yoke resting on dusty cobblestones beside a flowering almond branch",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb141",
+    "file": "bb141.webp",
+    "bookKey": "lamentations",
+    "bookNumber": 25,
+    "testament": "old",
+    "en": "Lamentations",
+    "ru": "Плач Иеремии",
+    "clue": "Empty ruined stone arches of a deserted city at dawn with a single glistening teardrop falling onto a weathered stone",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb142",
+    "file": "bb142.webp",
+    "bookKey": "ezekiel",
+    "bookNumber": 26,
+    "testament": "old",
+    "en": "Ezekiel",
+    "ru": "Иезекииль",
+    "clue": "A vast arid desert valley scattered with bleached dry bones as a luminous wind sweeps across them",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb143",
+    "file": "bb143.webp",
+    "bookKey": "ezekiel",
+    "bookNumber": 26,
+    "testament": "old",
+    "en": "Ezekiel",
+    "ru": "Иезекииль",
+    "clue": "Two glowing concentric golden wheels intersecting at right angles, their rims studded with gleaming jewel-like eyes amid storm clouds",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb144",
+    "file": "bb144.webp",
+    "bookKey": "daniel",
+    "bookNumber": 27,
+    "testament": "old",
+    "en": "Daniel",
+    "ru": "Даниил",
+    "clue": "Three majestic lions lying calmly asleep inside a deep sunlit stone pit as a shaft of light streams from an opening above",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb145",
+    "file": "bb145.webp",
+    "bookKey": "daniel",
+    "bookNumber": 27,
+    "testament": "old",
+    "en": "Daniel",
+    "ru": "Даниил",
+    "clue": "A towering ancient statue made of layered gold head, silver chest, bronze waist, iron legs, and crumbling clay feet",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb146",
+    "file": "bb146.webp",
+    "bookKey": "hosea",
+    "bookNumber": 28,
+    "testament": "old",
+    "en": "Hosea",
+    "ru": "Осия",
+    "clue": "A broken golden wedding ring gently mended with glowing gold beside fifteen silver coins and a sack of barley",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb147",
+    "file": "bb147.webp",
+    "bookKey": "joel",
+    "bookNumber": 29,
+    "testament": "old",
+    "en": "Joel",
+    "ru": "Иоиль",
+    "clue": "A dense dark cloud of locusts sweeping across a golden wheat field under a dramatic blood-red eclipse moon",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb148",
+    "file": "bb148.webp",
+    "bookKey": "amos",
+    "bookNumber": 30,
+    "testament": "old",
+    "en": "Amos",
+    "ru": "Амос",
+    "clue": "A heavy brass plumb line hanging perfectly straight beside a crooked ancient stone wall and a woven basket of ripe summer figs",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb149",
+    "file": "bb149.webp",
+    "bookKey": "obadiah",
+    "bookNumber": 31,
+    "testament": "old",
+    "en": "Obadiah",
+    "ru": "Авдий",
+    "clue": "An eagle's nest perched impossibly high inside a rose-red sandstone cliff fortress carved into sheer canyon rock",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb150",
+    "file": "bb150.webp",
+    "bookKey": "jonah",
+    "bookNumber": 32,
+    "testament": "old",
+    "en": "Jonah",
+    "ru": "Иона",
+    "clue": "A colossal whale breaching beneath a tiny wooden sailing ship tossed on dark stormy ocean waves",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb151",
+    "file": "bb151.webp",
+    "bookKey": "jonah",
+    "bookNumber": 32,
+    "testament": "old",
+    "en": "Jonah",
+    "ru": "Иона",
+    "clue": "A broad leafy green vine canopy shading a hilltop shelter overlooking a sprawling ancient walled city, with a tiny caterpillar at the vine's stem",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb152",
+    "file": "bb152.webp",
+    "bookKey": "micah",
+    "bookNumber": 33,
+    "testament": "old",
+    "en": "Micah",
+    "ru": "Михей",
+    "clue": "Glowing forged iron swords being hammered on an anvil into curved wooden-handled plowshares, with a quiet starlit village of Bethlehem on a distant hill",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb153",
+    "file": "bb153.webp",
+    "bookKey": "nahum",
+    "bookNumber": 34,
+    "testament": "old",
+    "en": "Nahum",
+    "ru": "Наум",
+    "clue": "Rushing floodwaters surging through shattered winged-bull stone gates of a grand ancient Mesopotamian fortress",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb154",
+    "file": "bb154.webp",
+    "bookKey": "habakkuk",
+    "bookNumber": 35,
+    "testament": "old",
+    "en": "Habakkuk",
+    "ru": "Аввакум",
+    "clue": "A solitary stone watchtower overlooking a barren fig tree and empty vineyard while a graceful deer leaps effortlessly across sunlit mountain peaks",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb155",
+    "file": "bb155.webp",
+    "bookKey": "zephaniah",
+    "bookNumber": 36,
+    "testament": "old",
+    "en": "Zephaniah",
+    "ru": "Софония",
+    "clue": "An antique glowing brass oil lantern searching through dark shadowed stone alleys toward a bright celebratory sunrise",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb156",
+    "file": "bb156.webp",
+    "bookKey": "haggai",
+    "bookNumber": 37,
+    "testament": "old",
+    "en": "Haggai",
+    "ru": "Аггей",
+    "clue": "Stacks of freshly cut cedar logs lying beside abandoned temple ruins while ornate paneled houses stand finished in the background",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb157",
+    "file": "bb157.webp",
+    "bookKey": "zechariah",
+    "bookNumber": 38,
+    "testament": "old",
+    "en": "Zechariah",
+    "ru": "Захария",
+    "clue": "A solid gold seven-branched lampstand fed directly by two living olive trees standing on its left and right",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb158",
+    "file": "bb158.webp",
+    "bookKey": "zechariah",
+    "bookNumber": 38,
+    "testament": "old",
+    "en": "Zechariah",
+    "ru": "Захария",
+    "clue": "A gentle young donkey standing peacefully on a cobblestone road strewn with palm branches beneath a royal golden crown",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb159",
+    "file": "bb159.webp",
+    "bookKey": "malachi",
+    "bookNumber": 39,
+    "testament": "old",
+    "en": "Malachi",
+    "ru": "Малахия",
+    "clue": "A radiant rising golden sun with stylized feathered wings spreading warm light over a crucible of molten refining silver",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb160",
+    "file": "bb160.webp",
+    "bookKey": "matthew",
+    "bookNumber": 40,
+    "testament": "new",
+    "en": "Matthew",
+    "ru": "От Матфея",
+    "clue": "A radiant giant star shining over a desert night as three ornate chests of gold, frankincense, and myrrh rest on silk",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb161",
+    "file": "bb161.webp",
+    "bookKey": "matthew",
+    "bookNumber": 40,
+    "testament": "new",
+    "en": "Matthew",
+    "ru": "От Матфея",
+    "clue": "A tiny mustard seed on a stone beside a sprawling leafy mustard tree filled with nesting songbirds",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb162",
+    "file": "bb162.webp",
+    "bookKey": "mark",
+    "bookNumber": 41,
+    "testament": "new",
+    "en": "Mark",
+    "ru": "От Марка",
+    "clue": "A small wooden fishing boat floating on mirror-calm glassy water surrounded by parting dark storm clouds",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb163",
+    "file": "bb163.webp",
+    "bookKey": "mark",
+    "bookNumber": 41,
+    "testament": "new",
+    "en": "Mark",
+    "ru": "От Марка",
+    "clue": "A rolled-up woven straw sleeping mat being lowered by four ropes through an open hole in a flat clay roof",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb164",
+    "file": "bb164.webp",
+    "bookKey": "luke",
+    "bookNumber": 42,
+    "testament": "new",
+    "en": "Luke",
+    "ru": "От Луки",
+    "clue": "A humble wooden feeding manger filled with golden straw softly illuminated inside a quiet stone stable at night",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb165",
+    "file": "bb165.webp",
+    "bookKey": "luke",
+    "bookNumber": 42,
+    "testament": "new",
+    "en": "Luke",
+    "ru": "От Луки",
+    "clue": "A winding dusty country road with an open wooden gate, a fine crimson robe, a gold ring, and sandals waiting at the threshold",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb166",
+    "file": "bb166.webp",
+    "bookKey": "john",
+    "bookNumber": 43,
+    "testament": "new",
+    "en": "John",
+    "ru": "От Иоанна",
+    "clue": "Six large stone water jars lined up in a sunlit courtyard with rich ruby-red wine overflowing from the rim of one jar",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb167",
+    "file": "bb167.webp",
+    "bookKey": "john",
+    "bookNumber": 43,
+    "testament": "new",
+    "en": "John",
+    "ru": "От Иоанна",
+    "clue": "A rustic wooden basket holding five crusty barley loaves and two silver fish on a grassy hillside overlooking a blue lake",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb168",
+    "file": "bb168.webp",
+    "bookKey": "acts",
+    "bookNumber": 44,
+    "testament": "new",
+    "en": "Acts",
+    "ru": "Деяния",
+    "clue": "Twelve delicate floating tongues of golden fire hovering in a circle inside a sunlit upper stone room with wind-blown curtains",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb169",
+    "file": "bb169.webp",
+    "bookKey": "acts",
+    "bookNumber": 44,
+    "testament": "new",
+    "en": "Acts",
+    "ru": "Деяния",
+    "clue": "Heavy iron prison chains lying unlocked and open on a stone cell floor beside an unbolted heavy wooden dungeon door",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb170",
+    "file": "bb170.webp",
+    "bookKey": "romans",
+    "bookNumber": 45,
+    "testament": "new",
+    "en": "Romans",
+    "ru": "К Римлянам",
+    "clue": "An iconic ancient Roman stone viaduct and Colosseum silhouette seen through a sunlit marble archway",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb171",
+    "file": "bb171.webp",
+    "bookKey": "romans",
+    "bookNumber": 45,
+    "testament": "new",
+    "en": "Romans",
+    "ru": "К Римлянам",
+    "clue": "A wild green olive branch carefully grafted onto the gnarled ancient trunk of a cultivated olive tree",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb172",
+    "file": "bb172.webp",
+    "bookKey": "1_corinthians",
+    "bookNumber": 46,
+    "testament": "new",
+    "en": "1 Corinthians",
+    "ru": "1 Коринфянам",
+    "clue": "A glowing red anatomical heart-shaped glass vessel resting peacefully beside an antique polished bronze hand mirror and a brass gong",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb173",
+    "file": "bb173.webp",
+    "bookKey": "1_corinthians",
+    "bookNumber": 46,
+    "testament": "new",
+    "en": "1 Corinthians",
+    "ru": "1 Коринфянам",
+    "clue": "A single dry wheat seed planted in dark soil transforming upward into a radiant golden stalk of grain against a bright sky",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb174",
+    "file": "bb174.webp",
+    "bookKey": "2_corinthians",
+    "bookNumber": 47,
+    "testament": "new",
+    "en": "2 Corinthians",
+    "ru": "2 Коринфянам",
+    "clue": "A humble cracked terracotta clay jar with brilliant golden treasure light shining outward through every crack",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb175",
+    "file": "bb175.webp",
+    "bookKey": "galatians",
+    "bookNumber": 48,
+    "testament": "new",
+    "en": "Galatians",
+    "ru": "К Галатам",
+    "clue": "A lush cornucopia basket brimming with nine distinct colorful fruits including grapes, figs, pomegranates, olives, and peaches",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb176",
+    "file": "bb176.webp",
+    "bookKey": "galatians",
+    "bookNumber": 48,
+    "testament": "new",
+    "en": "Galatians",
+    "ru": "К Галатам",
+    "clue": "A snapped heavy iron chain falling away in mid-air as a white bird soars freely out of an open wooden cage",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb177",
+    "file": "bb177.webp",
+    "bookKey": "ephesians",
+    "bookNumber": 49,
+    "testament": "new",
+    "en": "Ephesians",
+    "ru": "К Ефесянам",
+    "clue": "A complete gleaming Roman soldier's armor set arranged neatly: crested helmet, breastplate, belt, shield, sandals, and short sword",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb178",
+    "file": "bb178.webp",
+    "bookKey": "ephesians",
+    "bookNumber": 49,
+    "testament": "new",
+    "en": "Ephesians",
+    "ru": "К Ефесянам",
+    "clue": "A tall dividing stone wall crumbling down the middle to unite two separate courtyards over a single glowing cornerstone",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb179",
+    "file": "bb179.webp",
+    "bookKey": "philippians",
+    "bookNumber": 50,
+    "testament": "new",
+    "en": "Philippians",
+    "ru": "К Филиппийцам",
+    "clue": "A sunlit Greek stadium running track leading to a gleaming golden laurel wreath waiting at the finish line",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb180",
+    "file": "bb180.webp",
+    "bookKey": "philippians",
+    "bookNumber": 50,
+    "testament": "new",
+    "en": "Philippians",
+    "ru": "К Филиппийцам",
+    "clue": "A single radiant sunflower blooming brightly right beside a rusty iron prison chain inside a sunlit barred window",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb181",
+    "file": "bb181.webp",
+    "bookKey": "colossians",
+    "bookNumber": 51,
+    "testament": "new",
+    "en": "Colossians",
+    "ru": "К Колоссянам",
+    "clue": "A luminous golden crown floating at the center of orbiting planets, stars, and galaxies held together in cosmic harmony",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb182",
+    "file": "bb182.webp",
+    "bookKey": "1_thessalonians",
+    "bookNumber": 52,
+    "testament": "new",
+    "en": "1 Thessalonians",
+    "ru": "1 Фессалоникийцам",
+    "clue": "A gleaming golden trumpet emerging from luminous parting clouds at sunrise above a quiet sleeping hillside town",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb183",
+    "file": "bb183.webp",
+    "bookKey": "2_thessalonians",
+    "bookNumber": 53,
+    "testament": "new",
+    "en": "2 Thessalonians",
+    "ru": "2 Фессалоникийцам",
+    "clue": "A sturdy wooden workbench with carpenter's tools, freshly baked warm bread, and a glowing steady hourglass",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb184",
+    "file": "bb184.webp",
+    "bookKey": "1_timothy",
+    "bookNumber": 54,
+    "testament": "new",
+    "en": "1 Timothy",
+    "ru": "1 Тимофею",
+    "clue": "A glowing wooden relay baton being passed from a weathered older hand to a strong young hand beside a golden oil lamp",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb185",
+    "file": "bb185.webp",
+    "bookKey": "2_timothy",
+    "bookNumber": 55,
+    "testament": "new",
+    "en": "2 Timothy",
+    "ru": "2 Тимофею",
+    "clue": "A heavy folded woolen winter cloak, rolled blank parchment scrolls, and a glowing golden victor's crown on a stone prison bench",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb186",
+    "file": "bb186.webp",
+    "bookKey": "titus",
+    "bookNumber": 56,
+    "testament": "new",
+    "en": "Titus",
+    "ru": "К Титу",
+    "clue": "A sunlit Greek island coastline of whitewashed stone houses overlooking the sparkling turquoise sea with an anchor resting on the pier",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb187",
+    "file": "bb187.webp",
+    "bookKey": "philemon",
+    "bookNumber": 57,
+    "testament": "new",
+    "en": "Philemon",
+    "ru": "К Филимону",
+    "clue": "A folded blank parchment letter sealed with crimson wax resting atop a broken iron wrist shackle beside an open wooden doorway",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb188",
+    "file": "bb188.webp",
+    "bookKey": "hebrews",
+    "bookNumber": 58,
+    "testament": "new",
+    "en": "Hebrews",
+    "ru": "К Евреям",
+    "clue": "A heavy iron ship's anchor whose rope rises upward into luminous clouds through a parted purple-and-gold temple curtain",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb189",
+    "file": "bb189.webp",
+    "bookKey": "hebrews",
+    "bookNumber": 58,
+    "testament": "new",
+    "en": "Hebrews",
+    "ru": "К Евреям",
+    "clue": "A grand ancient amphitheater filled with luminous misty clouds surrounding a single sunlit running lane",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb190",
+    "file": "bb190.webp",
+    "bookKey": "james",
+    "bookNumber": 59,
+    "testament": "new",
+    "en": "James",
+    "ru": "Иакова",
+    "clue": "A small wooden ship's rudder and a horse's steel bit resting beside a single flickering match flame",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb191",
+    "file": "bb191.webp",
+    "bookKey": "james",
+    "bookNumber": 59,
+    "testament": "new",
+    "en": "James",
+    "ru": "Иакова",
+    "clue": "A clear vintage mirror reflecting a sunlit face while beside it a single wildflower blooms in warm morning mist",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb192",
+    "file": "bb192.webp",
+    "bookKey": "1_peter",
+    "bookNumber": 60,
+    "testament": "new",
+    "en": "1 Peter",
+    "ru": "1 Петра",
+    "clue": "A roaring lion prowling in dark twilight shadows opposite a gleaming refined gold ingot glowing warmly in a stone furnace",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb193",
+    "file": "bb193.webp",
+    "bookKey": "1_peter",
+    "bookNumber": 60,
+    "testament": "new",
+    "en": "1 Peter",
+    "ru": "1 Петра",
+    "clue": "Glowing living carved white cornerstones fitting seamlessly together to form a luminous temple wall",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb194",
+    "file": "bb194.webp",
+    "bookKey": "2_peter",
+    "bookNumber": 61,
+    "testament": "new",
+    "en": "2 Peter",
+    "ru": "2 Петра",
+    "clue": "A brilliant morning star rising over a dark ocean horizon as a single small lamp burns steadily on a rocky cliff",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb195",
+    "file": "bb195.webp",
+    "bookKey": "1_john",
+    "bookNumber": 62,
+    "testament": "new",
+    "en": "1 John",
+    "ru": "1 Иоанна",
+    "clue": "A pure radiant beam of white light cutting cleanly through a dark room to illuminate a warm glowing crystal heart",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb196",
+    "file": "bb196.webp",
+    "bookKey": "2_john",
+    "bookNumber": 63,
+    "testament": "new",
+    "en": "2 John",
+    "ru": "2 Иоанна",
+    "clue": "A single neatly rolled blank papyrus scroll tied with a crimson ribbon resting on a stone threshold beside an open welcoming door",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb197",
+    "file": "bb197.webp",
+    "bookKey": "3_john",
+    "bookNumber": 64,
+    "testament": "new",
+    "en": "3 John",
+    "ru": "3 Иоанна",
+    "clue": "A warmly lit guest table set with fresh bread, olives, water pitcher, and a traveler's walking staff leaning against the chair",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb198",
+    "file": "bb198.webp",
+    "bookKey": "jude",
+    "bookNumber": 65,
+    "testament": "new",
+    "en": "Jude",
+    "ru": "Иуды",
+    "clue": "A dramatic stormy ocean with wild foaming waves beneath wandering shooting stars and a solitary ancient lighthouse standing firm",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bb199",
+    "file": "bb199.webp",
+    "bookKey": "revelation",
+    "bookNumber": 66,
+    "testament": "new",
+    "en": "Revelation",
+    "ru": "Откровение",
+    "clue": "An ornate ancient blank scroll sealed with seven gleaming crimson wax seals resting beside seven golden lampstands",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bb200",
+    "file": "bb200.webp",
+    "bookKey": "revelation",
+    "bookNumber": 66,
+    "testament": "new",
+    "en": "Revelation",
+    "ru": "Откровение",
+    "clue": "Four dramatic silhouetted horses - white, fiery red, midnight black, and pale green - galloping across stormy golden clouds",
+    "difficulty": "easy"
   }
 ]
