@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 import Image from "next/image";
-import { ChevronRight, Users, Zap, Trophy, Smartphone, Gift, Globe } from "lucide-react";
+import { ChevronRight, Users, Zap, Trophy, Smartphone, Gift, Globe, BookOpen, UserCircle } from "lucide-react";
 
 const SAMPLE_SELFIES = [
   { src: "/images/selfie/s01.webp", alt: "Adam" },
@@ -14,10 +14,18 @@ const SAMPLE_SELFIES = [
   { src: "/images/selfie/s41.webp", alt: "Jesus" },
 ];
 
+const SAMPLE_BIBLE_BOOKS = [
+  { src: "/images/bible-books/bb001.webp", alt: "Genesis" },
+  { src: "/images/bible-books/bb050.webp", alt: "Jonah" },
+  { src: "/images/bible-books/bb044.webp", alt: "Daniel" },
+  { src: "/images/bible-books/bb068.webp", alt: "Acts" },
+];
+
 export default function LandingPage() {
   const t = useTranslations("landing");
   const nav = useTranslations("nav");
   const diff = useTranslations("difficulty");
+  const quizzes = useTranslations("quizSelection");
 
   return (
     <div className="landing">
@@ -34,35 +42,91 @@ export default function LandingPage() {
         </nav>
       </header>
 
-      {/* Hero Section */}
-      <section className="hero">
-        <div className="hero-content">
+      {/* Hero Section with Quiz Selection */}
+      <section className="hero hero-with-cards">
+        <div className="hero-content hero-content-centered">
           <h1 className="hero-title">{t("hero.title")}</h1>
-          <p className="hero-subtitle">{t("hero.subtitle")}</p>
+          <p className="hero-subtitle">{quizzes("chooseQuiz")}</p>
           <p className="hero-description">{t("hero.description")}</p>
-          <div className="hero-cta">
-            <Link href="/play/host" className="btn btn-primary btn-lg">
-              {t("hero.ctaHost")} <ChevronRight size={20} />
-            </Link>
-            <Link href="/play" className="btn btn-secondary btn-lg">
-              {t("hero.ctaJoin")}
-            </Link>
-          </div>
         </div>
-        <div className="hero-visual">
-          <div className="selfie-grid">
-            {SAMPLE_SELFIES.slice(0, 4).map((img, i) => (
-              <div key={i} className={`selfie-preview selfie-${i}`}>
-                <Image
-                  src={img.src}
-                  alt={img.alt}
-                  width={180}
-                  height={180}
-                  className="selfie-img"
-                />
+      </section>
+
+      {/* Quiz Cards Section */}
+      <section className="quiz-cards-section">
+        <div className="quiz-cards-grid">
+          {/* Selfie Quiz Card */}
+          <Link href="/play/host" className="quiz-card-large">
+            <div className="quiz-card-preview">
+              <div className="quiz-card-images selfie-preview-grid">
+                {SAMPLE_SELFIES.slice(0, 4).map((img, i) => (
+                  <div key={i} className="quiz-card-image-wrapper">
+                    <Image
+                      src={img.src}
+                      alt={img.alt}
+                      width={120}
+                      height={120}
+                      className="quiz-card-image"
+                    />
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
+            </div>
+            <div className="quiz-card-content">
+              <div className="quiz-card-icon">
+                <UserCircle size={28} />
+              </div>
+              <h2 className="quiz-card-title">{quizzes("selfieQuiz.title")}</h2>
+              <p className="quiz-card-description">{quizzes("selfieQuiz.description")}</p>
+              <div className="quiz-card-badges">
+                <span className="quiz-card-badge multiplayer">{quizzes("selfieQuiz.multiplayer")}</span>
+                <span className="quiz-card-badge realtime">{quizzes("selfieQuiz.realtime")}</span>
+              </div>
+              <span className="quiz-card-cta">
+                {quizzes("selfieQuiz.cta")} <ChevronRight size={18} />
+              </span>
+            </div>
+          </Link>
+
+          {/* Bible Books Quiz Card */}
+          <Link href="/bible-books" className="quiz-card-large">
+            <div className="quiz-card-preview">
+              <div className="quiz-card-images bible-preview-grid">
+                {SAMPLE_BIBLE_BOOKS.map((img, i) => (
+                  <div key={i} className="quiz-card-image-wrapper landscape">
+                    <Image
+                      src={img.src}
+                      alt={img.alt}
+                      width={180}
+                      height={101}
+                      className="quiz-card-image"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="quiz-card-content">
+              <div className="quiz-card-icon books">
+                <BookOpen size={28} />
+              </div>
+              <h2 className="quiz-card-title">{quizzes("bibleBooks.title")}</h2>
+              <p className="quiz-card-description">{quizzes("bibleBooks.description")}</p>
+              <div className="quiz-card-badges">
+                <span className="quiz-card-badge group">{quizzes("bibleBooks.groupMode")}</span>
+                <span className="quiz-card-badge books-count">{quizzes("bibleBooks.booksCount")}</span>
+              </div>
+              <span className="quiz-card-cta">
+                {quizzes("bibleBooks.cta")} <ChevronRight size={18} />
+              </span>
+            </div>
+          </Link>
+        </div>
+
+        {/* Join existing game link */}
+        <div className="join-game-section">
+          <p className="join-game-text">{quizzes("joinExisting")}</p>
+          <Link href="/play" className="btn btn-secondary">
+            {t("hero.ctaJoin")}
+          </Link>
         </div>
       </section>
 
