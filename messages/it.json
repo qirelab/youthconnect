@@ -298,6 +298,13 @@
       "groupMode": "Group Mode",
       "booksCount": "66 Bible Books",
       "cta": "Start"
+    },
+    "bibleEmojis": {
+      "title": "Guess the Bible Story by Emoji",
+      "description": "Group discussion mode: show three big emojis on screen and guess together which Bible story they represent. No timer, no scores.",
+      "groupMode": "Group Mode",
+      "storiesCount": "100 Stories",
+      "cta": "Start"
     }
   },
   "bibleBooks": {
@@ -592,5 +599,28 @@
     "bb198": "Wild waves under wandering stars and a lighthouse - contend for the faith (Jude 1:3, 13)",
     "bb199": "A scroll with seven seals beside seven golden lampstands (Rev 1:12; 5:1)",
     "bb200": "Four horses - white, red, black and pale - riding across stormy clouds (Rev 6:1-8)"
+  },
+  "bibleEmojis": {
+    "title": "Guess the Bible Story by Emoji",
+    "configDescription": "Configure the quiz for your group",
+    "testamentFilter": "Testament Filter",
+    "testament": {
+      "all": "All Stories",
+      "old": "Old Testament",
+      "new": "New Testament"
+    },
+    "availableStories": "Available stories",
+    "questionsCount": "Number of stories",
+    "startQuiz": "Start Quiz",
+    "backToSettings": "Back to Settings",
+    "storyProgress": "{current} / {total}",
+    "emojiAlt": "Emoji clue",
+    "showAnswer": "Show Answer",
+    "next": "Next",
+    "finish": "Finish",
+    "quizFinished": "Quiz Finished!",
+    "thankYou": "Thank you for participating!",
+    "tryAgain": "Try Again",
+    "backToHome": "Back to Home"
   }
 }

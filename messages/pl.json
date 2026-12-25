@@ -298,6 +298,13 @@
       "groupMode": "Tryb grupowy",
       "booksCount": "66 ksiąg Biblii",
       "cta": "Start"
+    },
+    "bibleEmojis": {
+      "title": "Zgadnij historię biblijną po emoji",
+      "description": "Tryb dyskusji grupowej: pokaż trzy duże emoji i wspólnie zgadnijcie, którą historię biblijną oznaczają. Bez timera i punktów.",
+      "groupMode": "Tryb grupowy",
+      "storiesCount": "100 historii",
+      "cta": "Start"
     }
   },
   "bibleBooks": {
@@ -592,5 +599,28 @@
     "bb198": "Wild waves under wandering stars and a lighthouse - contend for the faith (Jude 1:3, 13)",
     "bb199": "A scroll with seven seals beside seven golden lampstands (Rev 1:12; 5:1)",
     "bb200": "Four horses - white, red, black and pale - riding across stormy clouds (Rev 6:1-8)"
+  },
+  "bibleEmojis": {
+    "title": "Zgadnij historię biblijną po emoji",
+    "configDescription": "Skonfiguruj quiz dla swojej grupy",
+    "testamentFilter": "Filtr Testamentu",
+    "testament": {
+      "all": "Wszystkie historie",
+      "old": "Stary Testament",
+      "new": "Nowy Testament"
+    },
+    "availableStories": "Dostępne historie",
+    "questionsCount": "Liczba historii",
+    "startQuiz": "Rozpocznij quiz",
+    "backToSettings": "Wróć do ustawień",
+    "storyProgress": "{current} / {total}",
+    "emojiAlt": "Wskazówka emoji",
+    "showAnswer": "Pokaż odpowiedź",
+    "next": "Dalej",
+    "finish": "Zakończ",
+    "quizFinished": "Quiz zakończony!",
+    "thankYou": "Dziękujemy za udział!",
+    "tryAgain": "Spróbuj ponownie",
+    "backToHome": "Wróć do strony głównej"
   }
 }
