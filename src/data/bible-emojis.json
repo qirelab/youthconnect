@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "be001",
+    "emojis": [
+      "🍎",
+      "🐍",
+      "🌿"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Adam and Eve - The Fall",
+      "ru": "Адам и Ева - Грехопадение"
+    },
+    "reference": {
+      "en": "Genesis 3:1-24",
+      "ru": "Бытие 3:1-24"
+    },
+    "explanation": {
+      "en": "The serpent tempted Eve with the forbidden fruit in the Garden of Eden, and sin entered the world.",
+      "ru": "Змей искусил Еву запретным плодом в Эдемском саду, и грех вошёл в мир."
+    }
+  },
+  {
+    "id": "be002",
+    "emojis": [
+      "👼",
+      "👶",
+      "🐑"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Birth of Jesus",
+      "ru": "Рождение Иисуса"
+    },
+    "reference": {
+      "en": "Luke 2:1-20",
+      "ru": "Луки 2:1-20"
+    },
+    "explanation": {
+      "en": "Angels announced to shepherds that the Savior was born in Bethlehem and laid in a manger.",
+      "ru": "Ангелы возвестили пастухам, что в Вифлееме родился Спаситель и лежит в яслях."
+    }
+  },
+  {
+    "id": "be003",
+    "emojis": [
+      "🔥",
+      "🌿",
+      "👣"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Moses and the Burning Bush",
+      "ru": "Моисей и Неопалимая Купина"
+    },
+    "reference": {
+      "en": "Exodus 3:1-12",
+      "ru": "Исход 3:1-12"
+    },
+    "explanation": {
+      "en": "God called Moses from a bush that burned but was not consumed and sent him to free Israel.",
+      "ru": "Бог воззвал к Моисею из горящего и несгораемого куста и послал его освободить Израиль."
+    }
+  },
+  {
+    "id": "be004",
+    "emojis": [
+      "🐳",
+      "🙇",
+      "🌊"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Jonah and the Great Fish",
+      "ru": "Иона и большая рыба"
+    },
+    "reference": {
+      "en": "Jonah 1:17-2:10",
+      "ru": "Иона 1:17-2:10"
+    },
+    "explanation": {
+      "en": "Jonah fled from God's call, was swallowed by a great fish, prayed inside it, and was cast ashore.",
+      "ru": "Иона бежал от призвания Бога, был проглочен большой рыбой, молился внутри неё и был выброшен на берег."
+    }
+  },
+  {
+    "id": "be005",
+    "emojis": [
+      "⛓️",
+      "🦁",
+      "🧍"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Daniel in the Lions' Den",
+      "ru": "Даниил во рву львином"
+    },
+    "reference": {
+      "en": "Daniel 6:16-23",
+      "ru": "Даниил 6:16-23"
+    },
+    "explanation": {
+      "en": "Daniel was thrown to the lions for praying to God, but an angel shut the lions' mouths.",
+      "ru": "Даниила бросили ко львам за молитву Богу, но ангел заградил пасти львам."
+    }
+  },
+  {
+    "id": "be006",
+    "emojis": [
+      "🌧️",
+      "🌈",
+      "🛶"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Noah's Ark and the Flood",
+      "ru": "Ноев ковчег и потоп"
+    },
+    "reference": {
+      "en": "Genesis 6:9-9:17",
+      "ru": "Бытие 6:9-9:17"
+    },
+    "explanation": {
+      "en": "Noah built an ark, survived the flood, and God set a rainbow as a covenant sign.",
+      "ru": "Ной построил ковчег, пережил потоп, и Бог поставил радугу как знак завета."
+    }
+  },
+  {
+    "id": "be007",
+    "emojis": [
+      "🌊",
+      "👣",
+      "👻"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "Jesus Walks on Water",
+      "ru": "Иисус идёт по воде"
+    },
+    "reference": {
+      "en": "Matthew 14:22-33",
+      "ru": "Матфея 14:22-33"
+    },
+    "explanation": {
+      "en": "Jesus walked on the sea toward the disciples; Peter briefly walked too until fear made him sink.",
+      "ru": "Иисус шёл по морю к ученикам; Пётр тоже сделал несколько шагов, но от страха стал тонуть."
+    }
+  },
+  {
+    "id": "be008",
+    "emojis": [
+      "🎺",
+      "🏰",
+      "🧱"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Fall of Jericho",
+      "ru": "Падение Иерихона"
+    },
+    "reference": {
+      "en": "Joshua 6:1-20",
+      "ru": "Иисус Навин 6:1-20"
+    },
+    "explanation": {
+      "en": "Israel marched around Jericho, blew trumpets, shouted, and the city walls collapsed.",
+      "ru": "Израиль обходил Иерихон, трубил в трубы, воскликнул - и стены города пали."
+    }
+  },
+  {
+    "id": "be009",
+    "emojis": [
+      "🍞",
+      "🐟",
+      "🧺"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "Feeding the Five Thousand",
+      "ru": "Насыщение пяти тысяч"
+    },
+    "reference": {
+      "en": "John 6:1-14",
+      "ru": "Иоанна 6:1-14"
+    },
+    "explanation": {
+      "en": "Jesus multiplied five loaves and two fish so that thousands ate, and baskets of leftovers remained.",
+      "ru": "Иисус умножил пять хлебов и две рыбы: тысячи насытились, и ещё остались полные корзины."
+    }
+  },
+  {
+    "id": "be010",
+    "emojis": [
+      "🌾",
+      "🌙",
+      "✨"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Joseph's Dreams",
+      "ru": "Сны Иосифа"
+    },
+    "reference": {
+      "en": "Genesis 37:5-11",
+      "ru": "Бытие 37:5-11"
+    },
+    "explanation": {
+      "en": "Joseph dreamed that sheaves and stars bowed to him, foreshadowing his rise in Egypt.",
+      "ru": "Иосиф видел сны о снопах и звёздах, кланяющихся ему, предвещая его возвышение в Египте."
+    }
+  },
+  {
+    "id": "be011",
+    "emojis": [
+      "🌺",
+      "👗",
+      "🐦"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Lilies of the Field",
+      "ru": "Лилии полевые"
+    },
+    "reference": {
+      "en": "Matthew 6:28-30",
+      "ru": "Матфея 6:28-30"
+    },
+    "explanation": {
+      "en": "Jesus taught not to worry: God clothes the lilies more richly than Solomon and feeds the birds.",
+      "ru": "Иисус учил не заботиться: Бог одевает лилии прекраснее Соломона и питает птиц."
+    }
+  },
+  {
+    "id": "be012",
+    "emojis": [
+      "💪",
+      "💇",
+      "🏛️"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Samson",
+      "ru": "Самсон"
+    },
+    "reference": {
+      "en": "Judges 16:4-30",
+      "ru": "Судей 16:4-30"
+    },
+    "explanation": {
+      "en": "Samson's strength was in his uncut hair; after it was cut he was captured, then brought down the temple.",
+      "ru": "Сила Самсона была в нестриженых волосах; после стрижки его пленили, а потом он обрушил храм."
+    }
+  },
+  {
+    "id": "be013",
+    "emojis": [
+      "🪨",
+      "🌯",
+      "🧔"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Jesus Raises Lazarus",
+      "ru": "Иисус воскрешает Лазаря"
+    },
+    "reference": {
+      "en": "John 11:38-44",
+      "ru": "Иоанна 11:38-44"
+    },
+    "explanation": {
+      "en": "Lazarus had been dead four days; Jesus called him out of the tomb still wrapped in grave clothes.",
+      "ru": "Лазарь был мёртв четыре дня; Иисус вызвал его из гробницы ещё в погребальных пеленах."
+    }
+  },
+  {
+    "id": "be014",
+    "emojis": [
+      "5️⃣0️⃣",
+      "🗣️",
+      "🔥"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Pentecost",
+      "ru": "Пятидесятница"
+    },
+    "reference": {
+      "en": "Acts 2:1-4",
+      "ru": "Деяния 2:1-4"
+    },
+    "explanation": {
+      "en": "On the fiftieth day the Spirit came with tongues of fire, and the disciples spoke in many languages.",
+      "ru": "В пятидесятый день сошёл Дух с огненными языками, и ученики заговорили на разных языках."
+    }
+  },
+  {
+    "id": "be015",
+    "emojis": [
+      "👩",
+      "🏺",
+      "🐪"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Rebekah at the Well",
+      "ru": "Ревекка у колодца"
+    },
+    "reference": {
+      "en": "Genesis 24:15-20",
+      "ru": "Бытие 24:15-20"
+    },
+    "explanation": {
+      "en": "Abraham's servant prayed for a sign; Rebekah gave him water and also watered his camels.",
+      "ru": "Раб Авраама молился о знаке; Ревекка напоила его и напоила его верблюдов."
+    }
+  },
+  {
+    "id": "be016",
+    "emojis": [
+      "👩",
+      "🪣",
+      "🧔"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "The Samaritan Woman at the Well",
+      "ru": "Самарянка у колодца"
+    },
+    "reference": {
+      "en": "John 4:7-26",
+      "ru": "Иоанна 4:7-26"
+    },
+    "explanation": {
+      "en": "Jesus asked a Samaritan woman for a drink and offered her living water - revealing He is the Messiah.",
+      "ru": "Иисус попросил у самарянки напиться и предложил ей живую воду, открыв, что Он Мессия."
+    }
+  },
+  {
+    "id": "be017",
+    "emojis": [
+      "🐟",
+      "🪙",
+      "💰"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Coin in the Fish's Mouth",
+      "ru": "Монета во рту рыбы"
+    },
+    "reference": {
+      "en": "Matthew 17:24-27",
+      "ru": "Матфея 17:24-27"
+    },
+    "explanation": {
+      "en": "To pay the temple tax, Jesus told Peter to catch a fish - a coin for both of them was in its mouth.",
+      "ru": "Чтобы заплатить подать на храм, Иисус велел Петру поймать рыбу - во рту у неё была монета за обоих."
+    }
+  },
+  {
+    "id": "be018",
+    "emojis": [
+      "👴",
+      "🔪",
+      "🐑"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Abraham Offers Isaac",
+      "ru": "Авраам приносит Исаака"
+    },
+    "reference": {
+      "en": "Genesis 22:1-14",
+      "ru": "Бытие 22:1-14"
+    },
+    "explanation": {
+      "en": "God tested Abraham; as he raised the knife, God provided a ram in place of Isaac.",
+      "ru": "Бог испытал Авраама; когда тот занёс нож, Бог дал овна вместо Исаака."
+    }
+  },
+  {
+    "id": "be019",
+    "emojis": [
+      "🍷",
+      "✍️",
+      "🧱"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Belshazzar's Feast",
+      "ru": "Пир Валтасара"
+    },
+    "reference": {
+      "en": "Daniel 5:1-31",
+      "ru": "Даниил 5:1-31"
+    },
+    "explanation": {
+      "en": "A hand wrote on the palace wall during Belshazzar's feast; Daniel interpreted the judgment, and the kingdom fell.",
+      "ru": "Во время пира Валтасара рука писала на стене; Даниил истолковал суд, и царство пало."
+    }
+  },
+  {
+    "id": "be020",
+    "emojis": [
+      "💃",
+      "🍽️",
+      "🧔"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Death of John the Baptist",
+      "ru": "Смерть Иоанна Крестителя"
+    },
+    "reference": {
+      "en": "Mark 6:17-29",
+      "ru": "Марка 6:17-29"
+    },
+    "explanation": {
+      "en": "At Herod's banquet a dance led to John's beheading at Herodias's request.",
+      "ru": "На пиру Ирода танец привёл к тому, что по просьбе Иродиады Иоанну отсекли голову."
+    }
+  },
+  {
+    "id": "be021",
+    "emojis": [
+      "🌊",
+      "🧱",
+      "🚶"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Crossing the Red Sea",
+      "ru": "Переход через Красное море"
+    },
+    "reference": {
+      "en": "Exodus 14:21-31",
+      "ru": "Исход 14:21-31"
+    },
+    "explanation": {
+      "en": "Moses stretched out his hand; the sea parted into walls of water, and Israel walked through on dry ground.",
+      "ru": "Моисей простёр руку - море расступилось стенами воды, и Израиль прошёл по суше."
+    }
+  },
+  {
+    "id": "be022",
+    "emojis": [
+      "🪨",
+      "💧",
+      "🏃"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Water from the Rock",
+      "ru": "Вода из скалы"
+    },
+    "reference": {
+      "en": "Exodus 17:1-7",
+      "ru": "Исход 17:1-7"
+    },
+    "explanation": {
+      "en": "When Israel thirsted in the wilderness, Moses struck the rock and water flowed out.",
+      "ru": "Когда Израиль жаждал в пустыне, Моисей ударил в скалу - и потекла вода."
+    }
+  },
+  {
+    "id": "be023",
+    "emojis": [
+      "📜",
+      "⛰️",
+      "⚡"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Ten Commandments",
+      "ru": "Десять заповедей"
+    },
+    "reference": {
+      "en": "Exodus 20:1-17",
+      "ru": "Исход 20:1-17"
+    },
+    "explanation": {
+      "en": "God gave Moses the Ten Commandments on Mount Sinai amid thunder and lightning.",
+      "ru": "Бог дал Моисею Десять заповедей на горе Синай среди грома и молний."
+    }
+  },
+  {
+    "id": "be024",
+    "emojis": [
+      "🧱",
+      "🗼",
+      "🗣️"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Tower of Babel",
+      "ru": "Вавилонская башня"
+    },
+    "reference": {
+      "en": "Genesis 11:1-9",
+      "ru": "Бытие 11:1-9"
+    },
+    "explanation": {
+      "en": "People tried to build a tower to heaven; God confused their language and scattered them.",
+      "ru": "Люди захотели построить башню до небес; Бог смешал их языки и рассеял их."
+    }
+  },
+  {
+    "id": "be025",
+    "emojis": [
+      "🔥",
+      "🏙️",
+      "👩"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Lot's Wife Looks Back",
+      "ru": "Жена Лота оглядывается"
+    },
+    "reference": {
+      "en": "Genesis 19:15-26",
+      "ru": "Бытие 19:15-26"
+    },
+    "explanation": {
+      "en": "As Sodom burned, Lot's wife looked back and became a pillar of salt.",
+      "ru": "Когда горел Содом, жена Лота оглянулась и стала соляным столпом."
+    }
+  },
+  {
+    "id": "be026",
+    "emojis": [
+      "👶",
+      "🧺",
+      "🏞️"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Baby Moses in the Nile",
+      "ru": "Младенец Моисей в Ниле"
+    },
+    "reference": {
+      "en": "Exodus 2:1-10",
+      "ru": "Исход 2:1-10"
+    },
+    "explanation": {
+      "en": "Moses' mother hid him in a basket among the reeds; Pharaoh's daughter found and raised him.",
+      "ru": "Мать Моисея спрятала его в корзине среди тростника; дочь фараона нашла и воспитала его."
+    }
+  },
+  {
+    "id": "be027",
+    "emojis": [
+      "🐑",
+      "🩸",
+      "🚪"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Passover",
+      "ru": "Пасха"
+    },
+    "reference": {
+      "en": "Exodus 12:1-13",
+      "ru": "Исход 12:1-13"
+    },
+    "explanation": {
+      "en": "Israel marked doorposts with lamb's blood so the destroyer would pass over their homes.",
+      "ru": "Израиль пометил косяки дверей кровью агнца, чтобы губитель прошёл мимо их домов."
+    }
+  },
+  {
+    "id": "be028",
+    "emojis": [
+      "🪙",
+      "🐄",
+      "💃"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "The Golden Calf",
+      "ru": "Золотой телец"
+    },
+    "reference": {
+      "en": "Exodus 32:1-6",
+      "ru": "Исход 32:1-6"
+    },
+    "explanation": {
+      "en": "While Moses was on the mountain, Israel made a golden calf and celebrated around it.",
+      "ru": "Пока Моисей был на горе, Израиль сделал золотого тельца и праздновал вокруг него."
+    }
+  },
+  {
+    "id": "be029",
+    "emojis": [
+      "🍇",
+      "🕵️",
+      "🗺️"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Spies in Canaan",
+      "ru": "Соглядатаи в Ханаане"
+    },
+    "reference": {
+      "en": "Numbers 13:17-33",
+      "ru": "Числа 13:17-33"
+    },
+    "explanation": {
+      "en": "Twelve spies scouted the land; they brought back huge grapes, but most feared the inhabitants.",
+      "ru": "Двенадцать соглядатаев осмотрели землю; принесли огромные гроздья, но большинство устрашилось жителей."
+    }
+  },
+  {
+    "id": "be030",
+    "emojis": [
+      "🪨",
+      "👦",
+      "💪"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "David and Goliath",
+      "ru": "Давид и Голиаф"
+    },
+    "reference": {
+      "en": "1 Samuel 17:40-50",
+      "ru": "1 Царств 17:40-50"
+    },
+    "explanation": {
+      "en": "Young David felled the giant Goliath with a sling and a stone in the name of the Lord.",
+      "ru": "Юный Давид сразил великана Голиафа пращой и камнем во имя Господа."
+    }
+  },
+  {
+    "id": "be031",
+    "emojis": [
+      "🐑",
+      "👦",
+      "🎵"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "David the Shepherd Musician",
+      "ru": "Давид - пастух и музыкант"
+    },
+    "reference": {
+      "en": "1 Samuel 16:11-23",
+      "ru": "1 Царств 16:11-23"
+    },
+    "explanation": {
+      "en": "David was called from tending sheep; his harp playing soothed King Saul.",
+      "ru": "Давида призвали от овец; игра на арфе успокаивала царя Саула."
+    }
+  },
+  {
+    "id": "be032",
+    "emojis": [
+      "🔥",
+      "🌧️",
+      "⛰️"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Elijah on Mount Carmel",
+      "ru": "Илия на горе Кармил"
+    },
+    "reference": {
+      "en": "1 Kings 18:20-39",
+      "ru": "3 Царств 18:20-39"
+    },
+    "explanation": {
+      "en": "Elijah challenged Baal's prophets; fire from heaven consumed his water-soaked sacrifice.",
+      "ru": "Илия бросил вызов пророкам Ваала; огонь с неба попалил его жертву, облитую водой."
+    }
+  },
+  {
+    "id": "be033",
+    "emojis": [
+      "🕊️",
+      "🍞",
+      "🐦"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Elijah Fed by Ravens",
+      "ru": "Илию кормят вороны"
+    },
+    "reference": {
+      "en": "1 Kings 17:2-6",
+      "ru": "3 Царств 17:2-6"
+    },
+    "explanation": {
+      "en": "During drought God hid Elijah by a brook and sent ravens with bread and meat.",
+      "ru": "Во время засухи Бог укрыл Илию у потока и посылал воронов с хлебом и мясом."
+    }
+  },
+  {
+    "id": "be034",
+    "emojis": [
+      "🔥",
+      "🚗",
+      "⬆️"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Elijah Taken to Heaven",
+      "ru": "Вознесение Илии"
+    },
+    "reference": {
+      "en": "2 Kings 2:11",
+      "ru": "4 Царств 2:11"
+    },
+    "explanation": {
+      "en": "A chariot of fire appeared, and Elijah was taken up to heaven in a whirlwind.",
+      "ru": "Явилась огненная колесница, и Илия вознёсся на небо в вихре."
+    }
+  },
+  {
+    "id": "be035",
+    "emojis": [
+      "👦",
+      "🏺",
+      "🫒"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "The Widow's Oil",
+      "ru": "Елей вдовы"
+    },
+    "reference": {
+      "en": "2 Kings 4:1-7",
+      "ru": "4 Царств 4:1-7"
+    },
+    "explanation": {
+      "en": "Elisha told a widow to pour her little oil into many jars; it multiplied until every jar was full.",
+      "ru": "Елисей велел вдове разливать скудный елей по сосудам - он умножался, пока все не наполнились."
+    }
+  },
+  {
+    "id": "be036",
+    "emojis": [
+      "🧒",
+      "🛏️",
+      "🙏"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Elisha Raises the Shunammite's Son",
+      "ru": "Елисей воскрешает сына сунамитянки"
+    },
+    "reference": {
+      "en": "2 Kings 4:32-37",
+      "ru": "4 Царств 4:32-37"
+    },
+    "explanation": {
+      "en": "The boy died; Elisha prayed and stretched himself on the child, and life returned.",
+      "ru": "Мальчик умер; Елисей молился и простёрся над ним - и жизнь вернулась."
+    }
+  },
+  {
+    "id": "be037",
+    "emojis": [
+      "🐑",
+      "🧥",
+      "💰"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Joseph Sold by His Brothers",
+      "ru": "Иосифа продают братья"
+    },
+    "reference": {
+      "en": "Genesis 37:23-28",
+      "ru": "Бытие 37:23-28"
+    },
+    "explanation": {
+      "en": "Joseph's brothers stripped his coat and sold him to traders heading to Egypt.",
+      "ru": "Братья сняли с Иосифа одежду и продали его купцам, шедшим в Египет."
+    }
+  },
+  {
+    "id": "be038",
+    "emojis": [
+      "👑",
+      "💍",
+      "🏺"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Joseph Rules in Egypt",
+      "ru": "Иосиф правит в Египте"
+    },
+    "reference": {
+      "en": "Genesis 41:39-46",
+      "ru": "Бытие 41:39-46"
+    },
+    "explanation": {
+      "en": "After interpreting Pharaoh's dreams, Joseph was made second in Egypt and prepared for famine.",
+      "ru": "Истолковав сны фараона, Иосиф стал вторым в Египте и приготовил страну к голоду."
+    }
+  },
+  {
+    "id": "be039",
+    "emojis": [
+      "🎺",
+      "🏺",
+      "💪"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Gideon and the Midianites",
+      "ru": "Гедеон и мадианитяне"
+    },
+    "reference": {
+      "en": "Judges 7:16-22",
+      "ru": "Судей 7:16-22"
+    },
+    "explanation": {
+      "en": "With only 300 men, trumpets, and jars with torches, Gideon routed Midian's vast army.",
+      "ru": "Всего с 300 людьми, трубами и кувшинами со светильниками Гедеон разбил огромное войско Мадиама."
+    }
+  },
+  {
+    "id": "be040",
+    "emojis": [
+      "🌾",
+      "👩",
+      "👞"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Ruth and Boaz",
+      "ru": "Руфь и Вооз"
+    },
+    "reference": {
+      "en": "Ruth 3:1-11",
+      "ru": "Руфь 3:1-11"
+    },
+    "explanation": {
+      "en": "Ruth sought Boaz's protection at the threshing floor; he became her kinsman-redeemer.",
+      "ru": "Руфь искала защиты у Вооза на гумне; он стал её родственником-избавителем."
+    }
+  },
+  {
+    "id": "be041",
+    "emojis": [
+      "👸",
+      "📜",
+      "🛡️"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Esther Saves Her People",
+      "ru": "Есфирь спасает свой народ"
+    },
+    "reference": {
+      "en": "Esther 7:1-10",
+      "ru": "Есфирь 7:1-10"
+    },
+    "explanation": {
+      "en": "Queen Esther risked her life, exposed Haman's plot, and saved the Jews from destruction.",
+      "ru": "Царица Есфирь рискнула жизнью, раскрыла замысел Амана и спасла иудеев от гибели."
+    }
+  },
+  {
+    "id": "be042",
+    "emojis": [
+      "🧱",
+      "😢",
+      "🏙️"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Nehemiah Rebuilds the Wall",
+      "ru": "Неемия восстанавливает стену"
+    },
+    "reference": {
+      "en": "Nehemiah 2:11-18",
+      "ru": "Неемия 2:11-18"
+    },
+    "explanation": {
+      "en": "Nehemiah inspected Jerusalem's ruins at night and rallied the people to rebuild the wall.",
+      "ru": "Неемия ночью осмотрел развалины Иерусалима и воодушевил народ отстроить стену."
+    }
+  },
+  {
+    "id": "be043",
+    "emojis": [
+      "🔥",
+      "👦",
+      "🛡️"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Fiery Furnace",
+      "ru": "Огненная печь"
+    },
+    "reference": {
+      "en": "Daniel 3:19-27",
+      "ru": "Даниил 3:19-27"
+    },
+    "explanation": {
+      "en": "Shadrach, Meshach, and Abednego were thrown into the furnace, but a fourth figure walked with them unharmed.",
+      "ru": "Седраха, Мисаха и Авденаго бросили в печь, но с ними ходил четвёртый - и они не пострадали."
+    }
+  },
+  {
+    "id": "be044",
+    "emojis": [
+      "⭐",
+      "🐪",
+      "🎁"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Magi Visit Jesus",
+      "ru": "Волхвы у Иисуса"
+    },
+    "reference": {
+      "en": "Matthew 2:1-12",
+      "ru": "Матфея 2:1-12"
+    },
+    "explanation": {
+      "en": "Wise men followed a star, brought gold, frankincense, and myrrh, and worshiped the child.",
+      "ru": "Волхвы шли за звездой, принесли золото, ладан и смирну и поклонились Младенцу."
+    }
+  },
+  {
+    "id": "be045",
+    "emojis": [
+      "💧",
+      "🕊️",
+      "🔊"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "Baptism of Jesus",
+      "ru": "Крещение Иисуса"
+    },
+    "reference": {
+      "en": "Matthew 3:13-17",
+      "ru": "Матфея 3:13-17"
+    },
+    "explanation": {
+      "en": "Jesus was baptized; the Spirit descended like a dove, and the Father's voice affirmed Him.",
+      "ru": "Иисус крестился; Дух сошёл как голубь, и голос Отца подтвердил Его."
+    }
+  },
+  {
+    "id": "be046",
+    "emojis": [
+      "🍞",
+      "🍷",
+      "🙏"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Last Supper",
+      "ru": "Тайная вечеря"
+    },
+    "reference": {
+      "en": "Luke 22:14-20",
+      "ru": "Луки 22:14-20"
+    },
+    "explanation": {
+      "en": "Jesus shared bread and cup with His disciples, establishing the new covenant in His blood.",
+      "ru": "Иисус преломил хлеб и подал чашу ученикам, устанавливая новый завет в Своей крови."
+    }
+  },
+  {
+    "id": "be047",
+    "emojis": [
+      "✝️",
+      "🌑",
+      "🪨"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Crucifixion",
+      "ru": "Распятие"
+    },
+    "reference": {
+      "en": "Luke 23:33-46",
+      "ru": "Луки 23:33-46"
+    },
+    "explanation": {
+      "en": "Jesus was crucified; darkness fell, and He committed His spirit to the Father.",
+      "ru": "Иисуса распяли; настала тьма, и Он предал дух Отцу."
+    }
+  },
+  {
+    "id": "be048",
+    "emojis": [
+      "🪦",
+      "👼",
+      "🌅"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Resurrection",
+      "ru": "Воскресение"
+    },
+    "reference": {
+      "en": "Matthew 28:1-10",
+      "ru": "Матфея 28:1-10"
+    },
+    "explanation": {
+      "en": "At dawn the women found the tomb empty; an angel said He is risen.",
+      "ru": "На рассвете женщины нашли гроб пустым; ангел сказал: Он воскрес."
+    }
+  },
+  {
+    "id": "be049",
+    "emojis": [
+      "☁️",
+      "⬆️",
+      "👀"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Ascension",
+      "ru": "Вознесение"
+    },
+    "reference": {
+      "en": "Acts 1:9-11",
+      "ru": "Деяния 1:9-11"
+    },
+    "explanation": {
+      "en": "Jesus was taken up into a cloud; angels said He will return the same way.",
+      "ru": "Иисус вознёсся в облаке; ангелы сказали, что Он вернётся таким же образом."
+    }
+  },
+  {
+    "id": "be050",
+    "emojis": [
+      "👁️",
+      "🦵",
+      "🙌"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Healing the Blind Man",
+      "ru": "Исцеление слепого"
+    },
+    "reference": {
+      "en": "John 9:1-7",
+      "ru": "Иоанна 9:1-7"
+    },
+    "explanation": {
+      "en": "Jesus put mud on a man born blind and sent him to wash - he came back seeing.",
+      "ru": "Иисус помазал грязью глаза слепорождённого и послал умыться - тот вернулся зрячим."
+    }
+  },
+  {
+    "id": "be051",
+    "emojis": [
+      "🛏️",
+      "🚶",
+      "🏠"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Healing the Paralytic",
+      "ru": "Исцеление расслабленного"
+    },
+    "reference": {
+      "en": "Mark 2:1-12",
+      "ru": "Марка 2:1-12"
+    },
+    "explanation": {
+      "en": "Friends lowered a paralyzed man through the roof; Jesus forgave his sins and told him to walk.",
+      "ru": "Друзья спустили парализованного сквозь кровлю; Иисус простил грехи и велел ему ходить."
+    }
+  },
+  {
+    "id": "be052",
+    "emojis": [
+      "🌪️",
+      "⛵",
+      "🤫"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "Jesus Calms the Storm",
+      "ru": "Иисус усмиряет бурю"
+    },
+    "reference": {
+      "en": "Mark 4:35-41",
+      "ru": "Марка 4:35-41"
+    },
+    "explanation": {
+      "en": "A storm threatened the boat; Jesus rebuked wind and sea, and there was a great calm.",
+      "ru": "Буря грозила лодке; Иисус запретил ветру и морю - и стала великая тишина."
+    }
+  },
+  {
+    "id": "be053",
+    "emojis": [
+      "🍇",
+      "💰",
+      "👷"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Workers in the Vineyard",
+      "ru": "Работники в винограднике"
+    },
+    "reference": {
+      "en": "Matthew 20:1-16",
+      "ru": "Матфея 20:1-16"
+    },
+    "explanation": {
+      "en": "The landowner paid the last workers the same as the first - a parable of God's generous grace.",
+      "ru": "Хозяин заплатил последним столько же, сколько первым - притча о щедрой благодати Бога."
+    }
+  },
+  {
+    "id": "be054",
+    "emojis": [
+      "🌱",
+      "🪨",
+      "🐦"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "The Parable of the Sower",
+      "ru": "Притча о сеятеле"
+    },
+    "reference": {
+      "en": "Matthew 13:3-9",
+      "ru": "Матфея 13:3-9"
+    },
+    "explanation": {
+      "en": "Seed fell on path, rocks, thorns, and good soil - only the good soil bore abundant fruit.",
+      "ru": "Семя падало на дорогу, камень, тернии и добрую почву - только добрая принесла обильный плод."
+    }
+  },
+  {
+    "id": "be055",
+    "emojis": [
+      "🐑",
+      "9️⃣9️⃣",
+      "🔍"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "The Lost Sheep",
+      "ru": "Потерянная овца"
+    },
+    "reference": {
+      "en": "Luke 15:3-7",
+      "ru": "Луки 15:3-7"
+    },
+    "explanation": {
+      "en": "A shepherd leaves ninety-nine sheep to find the one that is lost and rejoices when he finds it.",
+      "ru": "Пастух оставляет девяносто девять овец, чтобы найти одну потерянную, и радуется, найдя её."
+    }
+  },
+  {
+    "id": "be056",
+    "emojis": [
+      "💰",
+      "🏠",
+      "🎉"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "The Prodigal Son",
+      "ru": "Блудный сын"
+    },
+    "reference": {
+      "en": "Luke 15:11-24",
+      "ru": "Луки 15:11-24"
+    },
+    "explanation": {
+      "en": "A son wasted his inheritance, returned in shame, and was welcomed with a feast by his father.",
+      "ru": "Сын растратил наследство, вернулся в стыде, и отец принял его с пиром."
+    }
+  },
+  {
+    "id": "be057",
+    "emojis": [
+      "💎",
+      "🛒",
+      "🔍"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "The Pearl of Great Price",
+      "ru": "Драгоценная жемчужина"
+    },
+    "reference": {
+      "en": "Matthew 13:45-46",
+      "ru": "Матфея 13:45-46"
+    },
+    "explanation": {
+      "en": "A merchant sold everything to buy one pearl of great value - a picture of the kingdom.",
+      "ru": "Купец продал всё, чтобы купить одну драгоценную жемчужину - образ Царства."
+    }
+  },
+  {
+    "id": "be058",
+    "emojis": [
+      "💡",
+      "🛏️",
+      "🏙️"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Lamp under a Basket",
+      "ru": "Светильник под сосудом"
+    },
+    "reference": {
+      "en": "Matthew 5:14-16",
+      "ru": "Матфея 5:14-16"
+    },
+    "explanation": {
+      "en": "Jesus said you are the light of the world - a lamp is not hidden but set on a stand.",
+      "ru": "Иисус сказал: вы - свет мира; светильник не прячут, а ставят на подсвечник."
+    }
+  },
+  {
+    "id": "be059",
+    "emojis": [
+      "🏠",
+      "🪨",
+      "🌊"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "House on the Rock",
+      "ru": "Дом на камне"
+    },
+    "reference": {
+      "en": "Matthew 7:24-27",
+      "ru": "Матфея 7:24-27"
+    },
+    "explanation": {
+      "en": "The wise build on rock; when floods come the house stands. The foolish build on sand and fall.",
+      "ru": "Мудрый строит на камне - дом стоит в наводнении. Глупый строит на песке и падает."
+    }
+  },
+  {
+    "id": "be060",
+    "emojis": [
+      "🤝",
+      "💰",
+      "🌳"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Zacchaeus the Tax Collector",
+      "ru": "Закхей мытарь"
+    },
+    "reference": {
+      "en": "Luke 19:1-10",
+      "ru": "Луки 19:1-10"
+    },
+    "explanation": {
+      "en": "Short Zacchaeus climbed a tree to see Jesus; then he repaid the poor fourfold with joy.",
+      "ru": "Низкорослый Закхей влез на дерево увидеть Иисуса; потом с радостью возместил обиженным вчетверо."
+    }
+  },
+  {
+    "id": "be061",
+    "emojis": [
+      "👩",
+      "🩸",
+      "🧥"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Woman Who Touched Jesus' Cloak",
+      "ru": "Женщина, коснувшаяся края одежды"
+    },
+    "reference": {
+      "en": "Mark 5:25-34",
+      "ru": "Марка 5:25-34"
+    },
+    "explanation": {
+      "en": "A woman bleeding for twelve years touched Jesus' cloak in faith and was healed instantly.",
+      "ru": "Женщина, двенадцать лет страдавшая кровотечением, с верой коснулась одежды Иисуса и тотчас исцелилась."
+    }
+  },
+  {
+    "id": "be062",
+    "emojis": [
+      "👧",
+      "😴",
+      "🤲"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Jairus's Daughter Raised",
+      "ru": "Воскрешение дочери Иаира"
+    },
+    "reference": {
+      "en": "Mark 5:35-43",
+      "ru": "Марка 5:35-43"
+    },
+    "explanation": {
+      "en": "Though told the girl was dead, Jesus took her hand and said, Little girl, arise.",
+      "ru": "Хотя сказали, что девочка умерла, Иисус взял её за руку и сказал: девица, встань."
+    }
+  },
+  {
+    "id": "be063",
+    "emojis": [
+      "🍷",
+      "💧",
+      "🎉"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "Water into Wine",
+      "ru": "Вода в вино"
+    },
+    "reference": {
+      "en": "John 2:1-11",
+      "ru": "Иоанна 2:1-11"
+    },
+    "explanation": {
+      "en": "At a wedding in Cana Jesus turned water into wine - His first recorded sign.",
+      "ru": "На браке в Кане Иисус превратил воду в вино - это первое записанное знамение."
+    }
+  },
+  {
+    "id": "be064",
+    "emojis": [
+      "🍞",
+      "😈",
+      "⛰️"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Temptation of Jesus",
+      "ru": "Искушение Иисуса"
+    },
+    "reference": {
+      "en": "Matthew 4:1-11",
+      "ru": "Матфея 4:1-11"
+    },
+    "explanation": {
+      "en": "After fasting forty days, Jesus refused the devil's offers of bread, spectacle, and kingdoms.",
+      "ru": "После сорокадневного поста Иисус отверг предложения дьявола о хлебе, чуде и царствах."
+    }
+  },
+  {
+    "id": "be065",
+    "emojis": [
+      "🌴",
+      "🐴",
+      "👏"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "Triumphal Entry",
+      "ru": "Вход Господень в Иерусалим"
+    },
+    "reference": {
+      "en": "Matthew 21:1-11",
+      "ru": "Матфея 21:1-11"
+    },
+    "explanation": {
+      "en": "Jesus entered Jerusalem on a donkey while crowds waved palm branches and shouted Hosanna.",
+      "ru": "Иисус въехал в Иерусалим на осле, а толпы махали пальмовыми ветвями и кричали: осанна!"
+    }
+  },
+  {
+    "id": "be066",
+    "emojis": [
+      "💰",
+      "💋",
+      "🛡️"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Judas Betrays Jesus",
+      "ru": "Иуда предаёт Иисуса"
+    },
+    "reference": {
+      "en": "Matthew 26:14-16, 47-50",
+      "ru": "Матфея 26:14-16, 47-50"
+    },
+    "explanation": {
+      "en": "Judas sold Jesus for thirty silver coins and betrayed Him with a kiss in Gethsemane.",
+      "ru": "Иуда продал Иисуса за тридцать серебреников и предал Его поцелуем в Гефсимании."
+    }
+  },
+  {
+    "id": "be067",
+    "emojis": [
+      "🐓",
+      "😢",
+      "🧔"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "Peter Denies Jesus",
+      "ru": "Пётр отрекается от Иисуса"
+    },
+    "reference": {
+      "en": "Luke 22:54-62",
+      "ru": "Луки 22:54-62"
+    },
+    "explanation": {
+      "en": "Peter denied knowing Jesus three times; then the rooster crowed and he wept bitterly.",
+      "ru": "Пётр трижды отрёкся, что знает Иисуса; запел петух - и он горько заплакал."
+    }
+  },
+  {
+    "id": "be068",
+    "emojis": [
+      "🕳️",
+      "🧺",
+      "🏃"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Paul Escapes in a Basket",
+      "ru": "Павел спасается в корзине"
+    },
+    "reference": {
+      "en": "Acts 9:23-25",
+      "ru": "Деяния 9:23-25"
+    },
+    "explanation": {
+      "en": "When plots rose against Paul in Damascus, disciples lowered him through the wall in a basket.",
+      "ru": "Когда в Дамаске замышляли убить Павла, ученики спустили его в корзине через стену."
+    }
+  },
+  {
+    "id": "be069",
+    "emojis": [
+      "⚡",
+      "🐴",
+      "👁️"
+    ],
+    "testament": "new",
+    "difficulty": "easy",
+    "title": {
+      "en": "Paul's Conversion",
+      "ru": "Обращение Павла"
+    },
+    "reference": {
+      "en": "Acts 9:1-9",
+      "ru": "Деяния 9:1-9"
+    },
+    "explanation": {
+      "en": "On the road to Damascus a light from heaven struck Saul blind, and he met the risen Lord.",
+      "ru": "По дороге в Дамаск свет с неба ослепил Савла, и он встретил воскресшего Господа."
+    }
+  },
+  {
+    "id": "be070",
+    "emojis": [
+      "⛓️",
+      "🎵",
+      "🌍"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Paul and Silas in Prison",
+      "ru": "Павел и Сила в темнице"
+    },
+    "reference": {
+      "en": "Acts 16:25-34",
+      "ru": "Деяния 16:25-34"
+    },
+    "explanation": {
+      "en": "Beaten and chained, they sang hymns; an earthquake opened the doors and the jailer believed.",
+      "ru": "Избитые и в цепях, они пели гимны; землетрясение открыло двери, и темничный страж уверовал."
+    }
+  },
+  {
+    "id": "be071",
+    "emojis": [
+      "🚢",
+      "⛈️",
+      "🏝️"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Paul Shipwrecked",
+      "ru": "Кораблекрушение Павла"
+    },
+    "reference": {
+      "en": "Acts 27:39-44",
+      "ru": "Деяния 27:39-44"
+    },
+    "explanation": {
+      "en": "Paul's ship wrecked near Malta; all aboard reached shore safely as God had promised.",
+      "ru": "Корабль Павла разбился у Мальты; все добрались до берега живыми, как обещал Бог."
+    }
+  },
+  {
+    "id": "be072",
+    "emojis": [
+      "🐍",
+      "🔥",
+      "✋"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Paul and the Viper",
+      "ru": "Павел и ехидна"
+    },
+    "reference": {
+      "en": "Acts 28:3-6",
+      "ru": "Деяния 28:3-6"
+    },
+    "explanation": {
+      "en": "A viper fastened on Paul's hand; he shook it into the fire and suffered no harm.",
+      "ru": "Ехидна повисла на руке Павла; он стряхнул её в огонь и не пострадал."
+    }
+  },
+  {
+    "id": "be073",
+    "emojis": [
+      "📖",
+      "💧",
+      "🛣️"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Philip and the Ethiopian",
+      "ru": "Филипп и ефиоплянин"
+    },
+    "reference": {
+      "en": "Acts 8:26-39",
+      "ru": "Деяния 8:26-39"
+    },
+    "explanation": {
+      "en": "Philip explained Isaiah to an Ethiopian official, who believed and was baptized by the roadside.",
+      "ru": "Филипп объяснил Исаию ефиопскому вельможе; тот уверовал и крестился у дороги."
+    }
+  },
+  {
+    "id": "be074",
+    "emojis": [
+      "🛏️",
+      "⬆️",
+      "🏠"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Peter Raises Tabitha",
+      "ru": "Пётр воскрешает Тавифу"
+    },
+    "reference": {
+      "en": "Acts 9:36-41",
+      "ru": "Деяния 9:36-41"
+    },
+    "explanation": {
+      "en": "Tabitha (Dorcas) had died; Peter prayed, said Tabitha, arise, and presented her alive.",
+      "ru": "Тавифа (Серна) умерла; Пётр помолился, сказал: Тавифа, встань - и отдал её живой."
+    }
+  },
+  {
+    "id": "be075",
+    "emojis": [
+      "🪟",
+      "😴",
+      "🩹"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Eutychus Falls from the Window",
+      "ru": "Евтих падает из окна"
+    },
+    "reference": {
+      "en": "Acts 20:7-12",
+      "ru": "Деяния 20:7-12"
+    },
+    "explanation": {
+      "en": "Eutychus fell asleep during Paul's long talk, fell from a third-floor window, and was raised.",
+      "ru": "Евтих уснул во время долгой речи Павла, упал с третьего этажа и был воскрешён."
+    }
+  },
+  {
+    "id": "be076",
+    "emojis": [
+      "🧱",
+      "🗣️",
+      "🐄"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Balaam's Donkey Speaks",
+      "ru": "Ослица Валаама говорит"
+    },
+    "reference": {
+      "en": "Numbers 22:21-35",
+      "ru": "Числа 22:21-35"
+    },
+    "explanation": {
+      "en": "Balaam's donkey saw the angel, refused to go, and spoke to rebuke the prophet.",
+      "ru": "Ослица Валаама увидела ангела, остановилась и заговорила, обличая пророка."
+    }
+  },
+  {
+    "id": "be077",
+    "emojis": [
+      "🦴",
+      "💨",
+      "🧍"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Valley of Dry Bones",
+      "ru": "Долина сухих костей"
+    },
+    "reference": {
+      "en": "Ezekiel 37:1-10",
+      "ru": "Иезекииль 37:1-10"
+    },
+    "explanation": {
+      "en": "Ezekiel saw dry bones come together, receive breath, and stand as a living army.",
+      "ru": "Иезекииль видел, как сухие кости соединились, приняли дух и встали живым войском."
+    }
+  },
+  {
+    "id": "be078",
+    "emojis": [
+      "🪓",
+      "💧",
+      "🌲"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "The Floating Ax Head",
+      "ru": "Всплывший топор"
+    },
+    "reference": {
+      "en": "2 Kings 6:1-7",
+      "ru": "4 Царств 6:1-7"
+    },
+    "explanation": {
+      "en": "When a borrowed ax head fell into the Jordan, Elisha made the iron float.",
+      "ru": "Когда одолженный топор упал в Иордан, Елисей сделал так, что железо всплыло."
+    }
+  },
+  {
+    "id": "be079",
+    "emojis": [
+      "🏛️",
+      "🧹",
+      "💰"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Cleansing the Temple",
+      "ru": "Очищение храма"
+    },
+    "reference": {
+      "en": "John 2:13-17",
+      "ru": "Иоанна 2:13-17"
+    },
+    "explanation": {
+      "en": "Jesus drove out the money changers, declaring His Father's house must not be a marketplace.",
+      "ru": "Иисус изгнал меновщиков, говоря, что дом Отца не должен быть домом торговли."
+    }
+  },
+  {
+    "id": "be080",
+    "emojis": [
+      "🦶",
+      "💧",
+      "🧼"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Jesus Washes the Disciples' Feet",
+      "ru": "Иисус умывает ноги ученикам"
+    },
+    "reference": {
+      "en": "John 13:3-15",
+      "ru": "Иоанна 13:3-15"
+    },
+    "explanation": {
+      "en": "At the supper Jesus washed His disciples' feet, modeling humble service.",
+      "ru": "На вечере Иисус умыл ноги ученикам, явив образец смиренного служения."
+    }
+  },
+  {
+    "id": "be081",
+    "emojis": [
+      "🌙",
+      "🌳",
+      "🩸"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Gethsemane",
+      "ru": "Гефсимания"
+    },
+    "reference": {
+      "en": "Matthew 26:36-46",
+      "ru": "Матфея 26:36-46"
+    },
+    "explanation": {
+      "en": "In the garden Jesus prayed in agony while the disciples slept, submitting to the Father's will.",
+      "ru": "В саду Иисус в муке молился, пока ученики спали, покоряясь воле Отца."
+    }
+  },
+  {
+    "id": "be082",
+    "emojis": [
+      "🌧️",
+      "🔥",
+      "🏙️"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Sodom and Gomorrah Destroyed",
+      "ru": "Гибель Содома и Гоморры"
+    },
+    "reference": {
+      "en": "Genesis 19:24-25",
+      "ru": "Бытие 19:24-25"
+    },
+    "explanation": {
+      "en": "The Lord rained sulfur and fire on Sodom and Gomorrah, overthrowing those cities.",
+      "ru": "Господь пролил на Содом и Гоморру серу и огонь и ниспроверг эти города."
+    }
+  },
+  {
+    "id": "be083",
+    "emojis": [
+      "👂",
+      "⚔️",
+      "🩹"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Peter Cuts Off Malchus's Ear",
+      "ru": "Пётр отсекает ухо Малху"
+    },
+    "reference": {
+      "en": "John 18:10-11; Luke 22:50-51",
+      "ru": "Иоанна 18:10-11; Луки 22:50-51"
+    },
+    "explanation": {
+      "en": "Peter struck the high priest's servant; Jesus rebuked him and healed the ear.",
+      "ru": "Пётр ударил раба первосвященника; Иисус упрекнул его и исцелил ухо."
+    }
+  },
+  {
+    "id": "be084",
+    "emojis": [
+      "🪙",
+      "🏦",
+      "😠"
+    ],
+    "testament": "new",
+    "difficulty": "hard",
+    "title": {
+      "en": "Parable of the Talents",
+      "ru": "Притча о талантах"
+    },
+    "reference": {
+      "en": "Matthew 25:14-30",
+      "ru": "Матфея 25:14-30"
+    },
+    "explanation": {
+      "en": "Servants received talents; those who invested were praised, the one who hid his was condemned.",
+      "ru": "Рабам дали таланты; умножившие были похвалены, спрятавший свой - осуждён."
+    }
+  },
+  {
+    "id": "be085",
+    "emojis": [
+      "🫒",
+      "🕊️",
+      "🏔️"
+    ],
+    "testament": "old",
+    "difficulty": "easy",
+    "title": {
+      "en": "Noah Sends the Dove",
+      "ru": "Ной выпускает голубя"
+    },
+    "reference": {
+      "en": "Genesis 8:6-12",
+      "ru": "Бытие 8:6-12"
+    },
+    "explanation": {
+      "en": "Noah sent a dove; it returned with an olive leaf, showing the floodwaters had receded.",
+      "ru": "Ной выпустил голубя; тот вернулся с масличным листом - воды потопа спали."
+    }
+  },
+  {
+    "id": "be086",
+    "emojis": [
+      "🛏️",
+      "😴",
+      "🪜"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Jacob's Ladder",
+      "ru": "Лестница Иакова"
+    },
+    "reference": {
+      "en": "Genesis 28:10-17",
+      "ru": "Бытие 28:10-17"
+    },
+    "explanation": {
+      "en": "Jacob dreamed of a ladder to heaven with angels ascending and descending on it.",
+      "ru": "Иаков видел во сне лестницу до неба, по которой восходили и нисходили ангелы."
+    }
+  },
+  {
+    "id": "be087",
+    "emojis": [
+      "🍲",
+      "🔴",
+      "🤝"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Esau Sells His Birthright",
+      "ru": "Исав продаёт первородство"
+    },
+    "reference": {
+      "en": "Genesis 25:29-34",
+      "ru": "Бытие 25:29-34"
+    },
+    "explanation": {
+      "en": "Hungry Esau sold his birthright to Jacob for a bowl of red stew.",
+      "ru": "Голодный Исав продал Иакову своё первородство за миску красной похлёбки."
+    }
+  },
+  {
+    "id": "be088",
+    "emojis": [
+      "👗",
+      "🌈",
+      "😢"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Joseph's Coat of Many Colors",
+      "ru": "Разноцветная одежда Иосифа"
+    },
+    "reference": {
+      "en": "Genesis 37:3-4",
+      "ru": "Бытие 37:3-4"
+    },
+    "explanation": {
+      "en": "Israel loved Joseph and gave him a special coat, stirring his brothers' jealousy.",
+      "ru": "Израиль любил Иосифа и дал ему особую одежду, возбудив зависть братьев."
+    }
+  },
+  {
+    "id": "be089",
+    "emojis": [
+      "🪨",
+      "🛏️",
+      "🥊"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Jacob Wrestles with God",
+      "ru": "Иаков борется с Богом"
+    },
+    "reference": {
+      "en": "Genesis 32:24-30",
+      "ru": "Бытие 32:24-30"
+    },
+    "explanation": {
+      "en": "Jacob wrestled all night with a mysterious man and received the name Israel.",
+      "ru": "Иаков всю ночь боролся с таинственным мужем и получил имя Израиль."
+    }
+  },
+  {
+    "id": "be090",
+    "emojis": [
+      "🐪",
+      "🧵",
+      "🚪"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Camel through the Eye of a Needle",
+      "ru": "Верблюд и игольные уши"
+    },
+    "reference": {
+      "en": "Matthew 19:23-24",
+      "ru": "Матфея 19:23-24"
+    },
+    "explanation": {
+      "en": "Jesus said it is hard for the rich to enter the kingdom - like a camel through a needle's eye.",
+      "ru": "Иисус сказал, что богатому трудно войти в Царство - легче верблюду пройти сквозь игольные уши."
+    }
+  },
+  {
+    "id": "be091",
+    "emojis": [
+      "🐟",
+      "🔥",
+      "🤝"
+    ],
+    "testament": "new",
+    "difficulty": "medium",
+    "title": {
+      "en": "Breakfast by the Sea",
+      "ru": "Завтрак у моря"
+    },
+    "reference": {
+      "en": "John 21:9-17",
+      "ru": "Иоанна 21:9-17"
+    },
+    "explanation": {
+      "en": "The risen Jesus cooked fish on a charcoal fire and restored Peter with three questions of love.",
+      "ru": "Воскресший Иисус жарил рыбу на огне и восстановил Петра тремя вопросами о любви."
+    }
+  },
+  {
+    "id": "be092",
+    "emojis": [
+      "👑",
+      "🐝",
+      "📜"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Deborah the Judge",
+      "ru": "Девора судия"
+    },
+    "reference": {
+      "en": "Judges 4:4-9",
+      "ru": "Судей 4:4-9"
+    },
+    "explanation": {
+      "en": "Deborah, a prophetess and judge, summoned Barak to defeat Sisera's army.",
+      "ru": "Девора, пророчица и судия, призвала Варака разбить войско Сисары."
+    }
+  },
+  {
+    "id": "be093",
+    "emojis": [
+      "⛺",
+      "🔨",
+      "😴"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Jael and Sisera",
+      "ru": "Иаиль и Сисара"
+    },
+    "reference": {
+      "en": "Judges 4:17-22",
+      "ru": "Судей 4:17-22"
+    },
+    "explanation": {
+      "en": "Jael welcomed fleeing Sisera into her tent, then drove a tent peg through his temple as he slept.",
+      "ru": "Иаиль приняла бегущего Сисару в шатёр и вогнала кол в висок ему, когда он спал."
+    }
+  },
+  {
+    "id": "be094",
+    "emojis": [
+      "🧒",
+      "🔊",
+      "🛏️"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "God Calls Young Samuel",
+      "ru": "Бог призывает юного Самуила"
+    },
+    "reference": {
+      "en": "1 Samuel 3:1-10",
+      "ru": "1 Царств 3:1-10"
+    },
+    "explanation": {
+      "en": "God called Samuel by name at night; Eli taught him to answer, Speak, Lord, for Your servant hears.",
+      "ru": "Бог ночью звал Самуила по имени; Илий научил отвечать: говори, Господи, ибо слышит раб Твой."
+    }
+  },
+  {
+    "id": "be095",
+    "emojis": [
+      "🦊",
+      "🔥",
+      "🌾"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Samson's Foxes",
+      "ru": "Лисицы Самсона"
+    },
+    "reference": {
+      "en": "Judges 15:4-5",
+      "ru": "Судей 15:4-5"
+    },
+    "explanation": {
+      "en": "Samson tied torches to foxes' tails and released them to burn the Philistines' fields.",
+      "ru": "Самсон привязал факелы к хвостам лисиц и пустил их жечь поля филистимлян."
+    }
+  },
+  {
+    "id": "be096",
+    "emojis": [
+      "🐋",
+      "🏙️",
+      "😔"
+    ],
+    "testament": "old",
+    "difficulty": "medium",
+    "title": {
+      "en": "Jonah Preaches in Nineveh",
+      "ru": "Иона проповедует в Ниневии"
+    },
+    "reference": {
+      "en": "Jonah 3:1-10",
+      "ru": "Иона 3:1-10"
+    },
+    "explanation": {
+      "en": "After the fish, Jonah warned Nineveh; the city repented and God withheld judgment.",
+      "ru": "После рыбы Иона предостерёг Ниневию; город покаялся, и Бог отменил суд."
+    }
+  },
+  {
+    "id": "be097",
+    "emojis": [
+      "👑",
+      "🛁",
+      "✉️"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "David and Bathsheba",
+      "ru": "Давид и Вирсавия"
+    },
+    "reference": {
+      "en": "2 Samuel 11:1-17",
+      "ru": "2 Царств 11:1-17"
+    },
+    "explanation": {
+      "en": "David saw Bathsheba bathing, sinned, and arranged Uriah's death in battle.",
+      "ru": "Давид увидел купающуюся Вирсавию, согрешил и устроил гибель Урии в бою."
+    }
+  },
+  {
+    "id": "be098",
+    "emojis": [
+      "🦁",
+      "🍯",
+      "❓"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Samson's Riddle",
+      "ru": "Загадка Самсона"
+    },
+    "reference": {
+      "en": "Judges 14:5-18",
+      "ru": "Судей 14:5-18"
+    },
+    "explanation": {
+      "en": "Samson found honey in a lion's carcass and posed a riddle at his wedding feast.",
+      "ru": "Самсон нашёл мёд в трупе льва и загадал загадку на свадебном пиру."
+    }
+  },
+  {
+    "id": "be099",
+    "emojis": [
+      "🌱",
+      "🐛",
+      "☀️"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Jonah and the Plant",
+      "ru": "Иона и растение"
+    },
+    "reference": {
+      "en": "Jonah 4:5-11",
+      "ru": "Иона 4:5-11"
+    },
+    "explanation": {
+      "en": "God grew a plant to shade Jonah, then withered it to teach him compassion for Nineveh.",
+      "ru": "Бог вырастил растение для тени Ионе, затем иссушил его, уча состраданию к Ниневии."
+    }
+  },
+  {
+    "id": "be100",
+    "emojis": [
+      "🪶",
+      "🔥",
+      "🙅"
+    ],
+    "testament": "old",
+    "difficulty": "hard",
+    "title": {
+      "en": "Nadab and Abihu",
+      "ru": "Надав и Авиуд"
+    },
+    "reference": {
+      "en": "Leviticus 10:1-2",
+      "ru": "Левит 10:1-2"
+    },
+    "explanation": {
+      "en": "Aaron's sons offered unauthorized fire before the Lord and were consumed.",
+      "ru": "Сыновья Аарона принесли чуждый огонь пред Господа и были попалены."
+    }
+  }
+]

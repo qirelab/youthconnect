@@ -298,6 +298,13 @@
       "groupMode": "Груповий режим",
       "booksCount": "66 книг Біблії",
       "cta": "Почати"
+    },
+    "bibleEmojis": {
+      "title": "Вгадай біблійну історію за емодзі",
+      "description": "Груповий режим для обговорення: покажіть три великі емодзі на екрані та разом вгадуйте, яка це біблійна історія. Без таймера та очок.",
+      "groupMode": "Груповий режим",
+      "storiesCount": "100 історій",
+      "cta": "Почати"
     }
   },
   "bibleBooks": {
@@ -592,5 +599,28 @@
     "bb198": "Wild waves under wandering stars and a lighthouse - contend for the faith (Jude 1:3, 13)",
     "bb199": "A scroll with seven seals beside seven golden lampstands (Rev 1:12; 5:1)",
     "bb200": "Four horses - white, red, black and pale - riding across stormy clouds (Rev 6:1-8)"
+  },
+  "bibleEmojis": {
+    "title": "Вгадай біблійну історію за емодзі",
+    "configDescription": "Налаштуйте вікторину для вашої групи",
+    "testamentFilter": "Фільтр за Завітом",
+    "testament": {
+      "all": "Усі історії",
+      "old": "Старий Завіт",
+      "new": "Новий Завіт"
+    },
+    "availableStories": "Доступно історій",
+    "questionsCount": "Кількість історій",
+    "startQuiz": "Почати вікторину",
+    "backToSettings": "До налаштувань",
+    "storyProgress": "{current} / {total}",
+    "emojiAlt": "Емодзі-загадка",
+    "showAnswer": "Показати відповідь",
+    "next": "Далі",
+    "finish": "Завершити",
+    "quizFinished": "Вікторину завершено!",
+    "thankYou": "Дякуємо за участь!",
+    "tryAgain": "Спробувати ще раз",
+    "backToHome": "Повернутися на головну"
   }
 }

@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 import Image from "next/image";
-import { ChevronRight, Users, Zap, Trophy, Smartphone, Gift, Globe, BookOpen, UserCircle } from "lucide-react";
+import { ChevronRight, Users, Zap, Trophy, Smartphone, Gift, Globe, BookOpen, UserCircle, Sparkles } from "lucide-react";
 
 const SAMPLE_SELFIES = [
   { src: "/images/selfie/s01.webp", alt: "Adam" },
@@ -19,6 +19,13 @@ const SAMPLE_BIBLE_BOOKS = [
   { src: "/images/bible-books/bb050.webp", alt: "Jonah" },
   { src: "/images/bible-books/bb044.webp", alt: "Daniel" },
   { src: "/images/bible-books/bb068.webp", alt: "Acts" },
+];
+
+const SAMPLE_BIBLE_EMOJIS = [
+  ["🍎", "🐍", "🌿"],
+  ["👼", "👶", "🐑"],
+  ["🔥", "🌿", "👣"],
+  ["🐳", "🙇", "🌊"],
 ];
 
 export default function LandingPage() {
@@ -116,6 +123,35 @@ export default function LandingPage() {
               </div>
               <span className="quiz-card-cta">
                 {quizzes("bibleBooks.cta")} <ChevronRight size={18} />
+              </span>
+            </div>
+          </Link>
+
+          {/* Bible Emojis Quiz Card */}
+          <Link href="/bible-emojis" className="quiz-card-large">
+            <div className="quiz-card-preview">
+              <div className="emoji-preview-grid">
+                {SAMPLE_BIBLE_EMOJIS.map((row, i) => (
+                  <div key={i} className="emoji-preview-row">
+                    {row.map((emoji, j) => (
+                      <span key={j} className="emoji-preview-glyph">{emoji}</span>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="quiz-card-content">
+              <div className="quiz-card-icon emojis">
+                <Sparkles size={28} />
+              </div>
+              <h2 className="quiz-card-title">{quizzes("bibleEmojis.title")}</h2>
+              <p className="quiz-card-description">{quizzes("bibleEmojis.description")}</p>
+              <div className="quiz-card-badges">
+                <span className="quiz-card-badge group">{quizzes("bibleEmojis.groupMode")}</span>
+                <span className="quiz-card-badge books-count">{quizzes("bibleEmojis.storiesCount")}</span>
+              </div>
+              <span className="quiz-card-cta">
+                {quizzes("bibleEmojis.cta")} <ChevronRight size={18} />
               </span>
             </div>
           </Link>
