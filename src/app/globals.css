@@ -100,6 +100,19 @@ button {
   gap: 14px;
 }
 
+.host-top .brand {
+  text-decoration: none;
+  color: var(--mist);
+}
+
+.host-top .brand:hover {
+  color: var(--cream);
+}
+
+.host-top .brand .title {
+  color: inherit;
+}
+
 .title {
   font-family: var(--font-display);
   font-size: clamp(24px, 5vw, 48px);
@@ -1332,15 +1345,21 @@ input.name:focus {
 
 .quiz-cards-section {
   padding: 0 24px 60px;
-  max-width: 1100px;
+  max-width: 1200px;
   margin: 0 auto;
 }
 
 .quiz-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   margin-bottom: 40px;
+}
+
+@media (max-width: 1024px) {
+  .quiz-cards-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .quiz-card-large {
